@@ -140,3 +140,29 @@ def test_encode_bytes_unsupported_mime_raises():
 def test_encode_bytes_empty_data_raises():
     with pytest.raises(ValueError, match="(?i)empty"):
         encode_bytes(b"", "image/png")
+
+
+# Edge cases
+
+
+def test_encode_file_uppercase_extension(fixtures_dir: Path, tmp_path: Path):
+    # Cameras and Windows tools often write IMG_0001.JPG.
+    path = tmp_path / "IMG_0001.JPG"
+    shutil.copy(fixtures_dir / "test.jpg", path)
+
+    result = asyncio.run(encode_file(path))
+
+    assert result.media_type is MediaType.JPEG
+    assert result.raw.startswith("data:image/jpeg;base64,")
+
+
+def test_encode_file_path_with_spaces_and_symbols(fixtures_dir: Path, tmp_path: Path):
+    folder = tmp_path / "my photos & clips"
+    folder.mkdir()
+    path = folder / "summer trip (1).png"
+    shutil.copy(fixtures_dir / "test.png", path)
+
+    result = asyncio.run(encode_file(path))
+
+    assert result.media_type is MediaType.PNG
+    assert decode_to_bytes(result.raw) == path.read_bytes()
