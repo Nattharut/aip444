@@ -1,0 +1,179 @@
+{
+  "slug": "software-engineer-co-op-ecobee",
+  "extracted_at": "2026-12-10T22:53:10.975331",
+  "today_used": "2026-12-10",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "posting": {
+    "title": "Software Engineer co-op",
+    "company": "ecobee",
+    "location": "Toronto, ON",
+    "remote_status": "onsite",
+    "employment_type": "full_time",
+    "term": "co-op",
+    "posting_date_evidence": "18 hours ago",
+    "posting_date_kind": "relative",
+    "posted_date": null,
+    "posting_age_days": 0,
+    "required_skills": [
+      "Java",
+      "Kotlin",
+      "Go",
+      "Linux"
+    ],
+    "preferred_skills": [],
+    "soft_skills": [
+      "Curious",
+      "Thoughtful",
+      "Practical",
+      "Eager to learn",
+      "Eager to improve software craft"
+    ],
+    "seniority": "intern_coop",
+    "experience_years_min": null,
+    "experience_text": null,
+    "education": "Current Computer Science, Software, Computer or Electrical Engineering student",
+    "equivalent_experience_accepted": false,
+    "salary": null,
+    "responsibilities": [
+      "Get hands-on with development of production features alongside your team",
+      "Participate in planning, scoping, and creating specifications for production features",
+      "Learn performance testing, unit testing, and debugging of critical high-volume systems",
+      "Work with backend technologies and techniques",
+      "Deploy applications within ecobee's infrastructure as well as AWS and Google Cloud Platform",
+      "Be mentored by senior software developers"
+    ],
+    "application_instructions": null,
+    "sensitive_info_requested": [],
+    "extraction_notes": "Posting opens with a boilerplate paragraph ('For more than 65 years... power is a promise') that does not match ecobee's own description and appears to be template text from another organization. AWS and Google Cloud Platform are mentioned only as possible deployment targets ('You may work on...'), not as required skills, so they are excluded. Background check is a condition of hire, not a request for sensitive information. No salary stated."
+  },
+  "age": {
+    "posting_age_days": 1,
+    "basis": "relative_to_capture",
+    "posted_date": "2026-12-09",
+    "llm_value": 0,
+    "note": "0 days before capture 2026-12-09 -> posted 2026-12-09; today 2026-12-10"
+  },
+  "source": {
+    "file_name": "ecobee-software-engineer-coop.pdf",
+    "sha256": "5fe869363a897749db66249fd917c96a0464a695870f26278377578eb142e23e",
+    "pages": 2,
+    "char_count": 4580,
+    "truncated": false,
+    "capture_date": "2026-12-09",
+    "capture_date_source": "pdf_metadata",
+    "emails": [],
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4497486570/"
+    ]
+  },
+  "research": {
+    "status": "ok",
+    "error": null,
+    "researched_at": "2026-12-10T22:53:10.976179",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "queries": [
+      "\"ecobee\" Toronto company headquarters employees smart thermostat",
+      "\"ecobee\" layoffs OR funding OR acquisition 2026",
+      "\"ecobee\" co-op OR intern reviews Glassdoor",
+      "ecobee news 2026 Generac smart thermostat announcement",
+      "ecobee engineering blog tech stack software developer Toronto"
+    ],
+    "result": {
+      "company_summary": "ecobee is a Toronto-based smart home / IoT company founded in 2007 that makes Wi-Fi smart thermostats, sensors, cameras, security products, and related energy-management hardware and software. It is headquartered in downtown Toronto with a satellite office in Leeds, UK and some remote staff in the US. Third-party aggregators put headcount in the roughly 500–1,000 range (LeadIQ says 501–1,000; SalesTools says 600+; LightSource says 500–1,000) — none of these is official. Since November 2021 it has been a subsidiary of Generac Holdings (NYSE: GNRC), which acquired it for up to $770M USD. Official website: ecobee.com. The LinkedIn posting appears to be a direct company posting, not a staffing agency.",
+      "industry": "Smart home / IoT — computers and electronics manufacturing (smart thermostats, sensors, cameras, security, energy management hardware and software)",
+      "size": "Estimated 500–1,000 employees (aggregator estimates: LeadIQ 501–1,000; SalesTools 600+; LightSource 500–1,000); no official figure found",
+      "headquarters": "Toronto, Ontario, Canada (downtown); satellite office in Leeds, UK, plus remote staff in the US",
+      "website": null,
+      "recent_news": [
+        {
+          "headline": "Rheem and ecobee partner to launch the ecobee Smart Thermostat Lite (works with EcoNet technology)",
+          "date": "2026-02-12",
+          "summary": "Rheem and ecobee partnered to launch the ecobee Smart Thermostat Lite, a pro-channel-exclusive thermostat; the release notes ecobee joined Generac Holdings in 2021.",
+          "url": "https://seekingalpha.com/pr/20397898-rheem-and-ecobee-partner-to-launch-the-ecobee-smart-thermostat-lite-works-with-econet"
+        },
+        {
+          "headline": "Introducing ecobee's Newest Pro-Exclusive Smart Thermostat: ecobee Smart Thermostat Lite",
+          "date": null,
+          "summary": "Generac investor press release announcing the ecobee Smart Thermostat Lite, available exclusively through Pro distribution channels, hardwired and designed with input from professionals.",
+          "url": "https://investors.generac.com/news-releases/news-release-details/introducing-ecobees-newest-pro-exclusive-smart-thermostat-ecobee"
+        },
+        {
+          "headline": "Introducing ecobee by Generac Smart Thermostat Enhanced with Home Energy Management",
+          "date": null,
+          "summary": "Generac launched the ecobee by Generac Smart Thermostat Enhanced, integrating with Generac Home Standby Generators and PWRcell 2 solar battery storage for home energy management.",
+          "url": "https://www.stocktitan.net/news/GNRC/introducing-ecobee-by-generac-smart-thermostat-enhanced-with-home-wpybr52q3eto.html"
+        },
+        {
+          "headline": "ecobee reports expanded SmartBuildings platform with a multifamily API",
+          "date": "2026-02",
+          "summary": "LightSource company profile notes ecobee reported an expanded SmartBuildings platform with a multifamily API added in February 2026.",
+          "url": "https://lightsource.ai/m/suppliers/ecobee"
+        },
+        {
+          "headline": "Ecobee to be acquired by US-based Generac for $770 million",
+          "date": "2021-11",
+          "summary": "Historical (not last 12 months): Generac acquired ecobee for up to $770M USD; CEO Stuart Lombard said Generac is committed to investing in ecobee and its employees in Toronto and Leeds.",
+          "url": "https://betakit.com/ecobee-to-be-acquired-by-us-based-generac-for-770-million"
+        }
+      ],
+      "culture_signals": [
+        {
+          "signal": "Glassdoor rating of 3.4 out of 5 based on 332 reviews; 52% of employees would recommend working there to a friend.",
+          "sentiment": "mixed",
+          "source_url": "https://www.glassdoor.com/Reviews/ecobee-Reviews-E773542.htm"
+        },
+        {
+          "signal": "Glassdoor review snippet: 'decent company but huge gaps in senior leadership and management training ruins culture' (anonymous former employee, less than 1 year); other reviews praise people, work-life balance, and customer support training.",
+          "sentiment": "mixed",
+          "source_url": "https://www.glassdoor.com/Reviews/ecobee-ecobee-Reviews-EI_IE773542.0,6_KH7,13.htm"
+        },
+        {
+          "signal": "Indeed (24 reviews) includes older intern/co-op entries: a Hardware Engineering Intern called it 'an amazing company culture with good perks. Great place to learn'; a Technical Support Specialist co-op said 'you feel like family'; a Web Developer Intern praised people, perks, and info sessions. Note these reviews are mostly from 2016–2019.",
+          "sentiment": "positive",
+          "source_url": "https://www.indeed.com/cmp/Ecobee-2/reviews"
+        },
+        {
+          "signal": "Indeed Web Developer reviews in Toronto: an intern called it an 'awesome company to work for' with great people and benefits; a Web Developer noted a laid-back environment and good work-life balance but low pay raises for current employees.",
+          "sentiment": "mixed",
+          "source_url": "https://ca.indeed.com/cmp/Ecobee-2/reviews?fcountry=CA&floc=Toronto%2C+ON&fjobtitle=Web+Developer"
+        }
+      ],
+      "applicant_insights": [
+        "Interview process: Glassdoor lists 154 interview reports; experiences are mixed. A July 2026 Business Analyst candidate in Toronto (declined offer) described a 'negative experience / average interview' involving 'a bunch of technical questions' plus HR questions.",
+        "Tech stack (from ecobee job postings): backend in Go for high-load, highly concurrent services; the Energy Control Platform (ECP) API powers demand-response and grid resiliency programs for utility partners; also mobile experiences, smart-building tools, third-party APIs, and platform/connectivity services. GitHub-detected technologies include Node.js. This aligns with the posting's mention of AWS and Google Cloud Platform deployment.",
+        "Work model caveat: the posting says onsite, but ecobee's own senior postings describe a hybrid schedule with in-office work required on Wednesdays and Thursdays from the Toronto office — worth clarifying with the recruiter whether the co-op is truly five days onsite.",
+        "No information found on return offers for co-ops.",
+        "No engineering blog surfaced in the searches.",
+        "No layoffs, hiring freezes, or new funding events were found in the last 12 months in these results; the only M&A/funding items are historical (2021 Generac acquisition and earlier VC rounds). Absence of evidence is not proof there were none."
+      ],
+      "concerns": [
+        "Glassdoor sentiment is lukewarm (3.4/5, 52% recommend), with a recurring complaint about senior leadership and management training.",
+        "Intern/co-op reviews found are dated (mostly 2016–2019) and largely from support or web-dev roles rather than backend engineering, so they may not reflect the current co-op experience.",
+        "Employee-count figures come from third-party aggregators and conflict; no official number was found.",
+        "The posting says onsite while other ecobee postings describe hybrid (Wed/Thu in office) — the actual co-op arrangement is unclear.",
+        "No recent news about layoffs was found, but the searches were limited to four queries and cannot rule them out."
+      ],
+      "sources": [
+        "https://lightsource.ai/m/suppliers/ecobee",
+        "https://salestools.io/pt/report/ecobee-headquarters",
+        "https://leadiq.com/c/ecobee/5a1d7c56240000240055dcda",
+        "https://tavily.com/knowledge/company/LtrYeKGMRbra",
+        "https://pitchbook.com/profiles/company/52917-94",
+        "https://betakit.com/ecobee-to-be-acquired-by-us-based-generac-for-770-million",
+        "https://seekingalpha.com/pr/20397898-rheem-and-ecobee-partner-to-launch-the-ecobee-smart-thermostat-lite-works-with-econet",
+        "https://investors.generac.com/news-releases/news-release-details/introducing-ecobees-newest-pro-exclusive-smart-thermostat-ecobee",
+        "https://www.stocktitan.net/news/GNRC/introducing-ecobee-by-generac-smart-thermostat-enhanced-with-home-wpybr52q3eto.html",
+        "https://www.glassdoor.com/Reviews/ecobee-Reviews-E773542.htm",
+        "https://www.glassdoor.com/Reviews/ecobee-ecobee-Reviews-EI_IE773542.0,6_KH7,13.htm",
+        "https://www.glassdoor.ca/Interview/ecobee-Interview-Questions-E773542.htm",
+        "https://www.indeed.com/cmp/Ecobee-2/reviews",
+        "https://ca.indeed.com/cmp/Ecobee-2/reviews?fcountry=CA&floc=Toronto%2C+ON&fjobtitle=Web+Developer",
+        "https://peerlist.io/company/ecobee/careers/software-engineer-backend/jobhjkrpo6rka9m6p1kgjng9elj86b",
+        "https://www.climatechangecareers.com/job/ecobee/toronto-canada/senior-software-engineer",
+        "https://www.climatechangecareers.com/job/ecobee/toronto-canada/staff-software-engineer",
+        "https://jobs.climatedraft.org/companies/ecobee/jobs/79577375-senior-software-engineer"
+      ],
+      "confidence": "medium"
+    }
+  }
+}
