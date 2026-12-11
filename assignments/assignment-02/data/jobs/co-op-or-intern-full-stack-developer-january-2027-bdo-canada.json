@@ -1,0 +1,185 @@
+{
+  "slug": "co-op-or-intern-full-stack-developer-january-2027-bdo-canada",
+  "extracted_at": "2026-12-09T12:43:05.088972",
+  "today_used": "2026-12-09",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "posting": {
+    "title": "Co-op or Intern, Full-Stack Developer (January 2027)",
+    "company": "BDO Canada",
+    "location": "Ottawa, ON",
+    "remote_status": "hybrid",
+    "employment_type": "internship_coop",
+    "term": "January 2027",
+    "posting_date_evidence": "Reposted 1 week ago",
+    "posting_date_kind": "relative",
+    "posted_date": null,
+    "posting_age_days": 7,
+    "required_skills": [
+      "ASP.NET Core",
+      "C#",
+      "React",
+      "Angular",
+      "JavaScript",
+      "Azure",
+      "Python"
+    ],
+    "preferred_skills": [
+      "Microsoft stack"
+    ],
+    "soft_skills": [
+      "problem solving",
+      "collaboration",
+      "integrity",
+      "respect"
+    ],
+    "seniority": "intern_coop",
+    "experience_years_min": null,
+    "experience_text": "Prior experience developing using the Microsoft stack of technologies is not required but is considered an asset",
+    "education": "Candidate for Math, Computer Science, Engineering, or related field",
+    "equivalent_experience_accepted": false,
+    "salary": {
+      "min_amount": 51000.0,
+      "max_amount": 78000.0,
+      "currency": null,
+      "period": "year",
+      "raw_text": "The expected range of compensation for this role is $51,000-$78,000.",
+      "source": "employer"
+    },
+    "responsibilities": [
+      "Utilize the full stack of technologies including ASP.NET Core (C#) and React or Angular (JavaScript)",
+      "Develop applications on public cloud such as Microsoft Azure",
+      "Participate in the innovation program with exposure to GenAI (Azure OpenAI, Python)",
+      "Apply analytical and problem-solving skills to solve challenging client problems",
+      "Identify and recommend improvements focused on effective service delivery to clients",
+      "Participate in the adoption of digital tools and strategies"
+    ],
+    "application_instructions": "Click “Apply now” to send your up-to-date resume to one of our Talent Acquisition Specialists.",
+    "sensitive_info_requested": [],
+    "extraction_notes": "LinkedIn's job header lists 'Full-time' while the role is a co-op/intern position; employment_type recorded as internship_coop. Salary '$51,000-$78,000' is stated without an explicit currency (Canadian posting, but currency left null rather than inferred). The posting mentions React or Angular as alternatives; both are listed as required. A note in the posting says BDO may use AI-enabled tools in its recruitment process and that 'our use of AI does not replace human decision making' - this is employer boilerplate, not an instruction to an extraction tool."
+  },
+  "age": {
+    "posting_age_days": 7,
+    "basis": "relative_to_capture",
+    "posted_date": "2026-12-02",
+    "llm_value": 7,
+    "note": "7 days before capture 2026-12-09 -> posted 2026-12-02; today 2026-12-09"
+  },
+  "source": {
+    "file_name": "bdo-full-stack-developer-coop.pdf",
+    "sha256": "23dbc62eba1802c4c87caa19fdf255fcee7bee02d2e3e4d065a24e2d32481641",
+    "pages": 3,
+    "char_count": 6688,
+    "truncated": false,
+    "capture_date": "2026-12-09",
+    "capture_date_source": "pdf_metadata",
+    "emails": [],
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4492787125/"
+    ]
+  },
+  "research": {
+    "status": "ok",
+    "error": null,
+    "researched_at": "2026-12-09T12:43:05.090115",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "queries": [
+      "\"BDO Canada\" Ottawa technology consulting office",
+      "\"BDO Canada\" layoffs OR restructuring 2026",
+      "\"BDO Canada\" co-op OR intern review Glassdoor student",
+      "\"BDO Digital\" Canada application development Azure React careers",
+      "\"BDO Digital\" Canada application development modernization Azure careers",
+      "BDO Canada Glassdoor reviews employee culture accounting firm"
+    ],
+    "result": {
+      "company_summary": "BDO Canada LLP is the Canadian firm providing assurance, tax, and consulting services, and this posting sits within BDO Digital, its technology consulting arm. BDO describes BDO Digital as a team of 530+ individuals with Microsoft specializations across Data & AI, Digital & App Innovation, Infrastructure, Business Applications, Modern Work, and Security, and says it is a Microsoft Direct CSP supporting Azure services. The Ottawa office is real and staffed, with its own Managing Partner and multiple technology-consulting roles posted.",
+      "industry": "Professional services — assurance, tax, and technology/business consulting",
+      "size": "Approximately 6,394 total employees worldwide as of June 2026 (Revelio Labs estimate); BDO Digital itself is described by BDO as 530+ individuals",
+      "headquarters": null,
+      "website": "https://www.bdo.ca",
+      "recent_news": [
+        {
+          "headline": "BDO Canada partners with ServiceNow to help organizations govern AI and simplify operations",
+          "date": "2026-10-30",
+          "summary": "BDO Canada announced a partnership with ServiceNow aimed at helping organizations govern AI and simplify operations.",
+          "url": "https://workopia.io/hiring-intelligence/bdo-canada"
+        },
+        {
+          "headline": "BDO Canada partners with Workday to help organizations transform HR, finance, and planning",
+          "date": "2026-09-01",
+          "summary": "BDO Canada announced a Workday partnership focused on HR, finance, and planning transformation for clients.",
+          "url": "https://workopia.io/hiring-intelligence/bdo-canada"
+        },
+        {
+          "headline": "Canada's next productivity gains will depend on leadership, not technology investment alone, BDO Canada finds",
+          "date": "2026-09-10",
+          "summary": "BDO Canada published research arguing that leadership, rather than technology investment alone, will drive Canada's next productivity gains.",
+          "url": "https://workopia.io/hiring-intelligence/bdo-canada"
+        },
+        {
+          "headline": "BDO Canada had 914 active job postings in 2026, up 89.5% from 2025",
+          "date": null,
+          "summary": "Revelio Labs reports BDO Canada's active job postings rose 89.5% year over year in 2026, while total headcount declined 3.9% from 6,652 in 2023 to 6,394 in 2026.",
+          "url": "https://www.reveliolabs.com/companies/bdo-canada/employees"
+        }
+      ],
+      "culture_signals": [
+        {
+          "signal": "Glassdoor aggregate ratings across BDO: career opportunities 3.4, culture & values 3.2, senior management 3.1, work/life balance 3.1, with a 58% positive business outlook.",
+          "sentiment": "mixed",
+          "source_url": "https://www.glassdoor.com/Reviews/BDO-high-turnover-Reviews-EI_IE7508.0,3_KH4,17.htm"
+        },
+        {
+          "signal": "Recurring Glassdoor themes include high turnover, limited advancement prospects, and unclear expectations from leadership.",
+          "sentiment": "negative",
+          "source_url": "https://www.glassdoor.com/Reviews/BDO-accounting-firm-Reviews-EI_IE7508.0,3_KH4,19.htm"
+        },
+        {
+          "signal": "An intermediate accountant review praises working with experienced people but flags high billables and stress at times; another says culture 'used to be better.'",
+          "sentiment": "mixed",
+          "source_url": "https://www.glassdoor.com/Reviews/BDO-people-Reviews-EI_IE7508.0,3_KH4,10.htm"
+        },
+        {
+          "signal": "Blind shows BDO Canada rated 4.0/5 overall, highest on company culture (4.3) and lowest on compensation/benefits (3.7), with a reviewer citing great people, work-life balance, benefits and improved pay.",
+          "sentiment": "positive",
+          "source_url": "https://www.teamblind.com/company/BDO-Canada/reviews"
+        }
+      ],
+      "applicant_insights": [
+        "The posting appears to be a genuine BDO Digital listing: Indeed carries the same text, 'BDO Digital is looking for a Co-op or Intern, Full-Stack Developer to join our AppDev team,' with the identical 'Develop application on public cloud such as MSFT Azure' line.",
+        "BDO Digital is actively hiring around this team — the same job board shows Cloud Engineer, Forward Deployed Engineer and Cloud Analyst roles.",
+        "BDO runs an established co-op/intern program with many 'Co-op or Intern' postings (Technology Risk Assurance, Implementation Consultant, Cloud Analyst, Indigenous Student Program) and recruits on campus via Prosple.",
+        "Compensation benchmark: a BDO Cloud Analyst co-op was listed at CAD 44,000–50,000 per year (Prosple's Glassdoor-sourced estimate) — a different role and Toronto-based, but a useful anchor.",
+        "Tech stack aligns with the posting: Azure, Microsoft solution areas, application development & modernization; LeadIQ also lists Azure Databricks, Datadog, MATLAB and AI tooling.",
+        "No interview-process details or return-offer data for this specific role appeared in the search results."
+      ],
+      "concerns": [
+        "Revelio Labs reports BDO Canada's total headcount declined 3.9% from 6,652 in 2023 to 6,394 in 2026, even as postings rose — growth is concentrated in hiring, not overall firm size.",
+        "Glassdoor reviews repeatedly cite high turnover, limited advancement, and stressful billable targets.",
+        "The only layoff story returned was from 2020 (COVID-era Vancouver office downsizing), not current — no evidence of a 2026 layoff, hiring freeze, or acquisition was found.",
+        "Culture reviews are heavily weighted toward audit/tax staff; no reviews of the BDO Digital AppDev co-op experience or engineering blog posts surfaced, so developer culture is unverified.",
+        "The role is consulting-shaped (client delivery, billable work) inside an accounting firm rather than a product-tech company."
+      ],
+      "sources": [
+        "https://ca.linkedin.com/jobs/view/manager-modern-workplace-technology-consulting-at-bdo-canada-4449908668",
+        "https://simplify.jobs/p/aeefcb4e-6953-436f-9de0-7116ed4a8732/Manager-Business-Analysis--Technology-Consulting",
+        "https://www.bdo.ca/about/news/mike-abbott-joins-bdo-as-ottawa-office-managing-partner",
+        "https://ca.linkedin.com/jobs/view/bilingual-consultant-management-consulting-at-bdo-canada-4335975228",
+        "https://workopia.io/hiring-intelligence/bdo-canada",
+        "https://www.goingconcern.com/layoff-watch-20-at-least-one-bdo-canada-office-is-downsizing-its-headcount",
+        "https://www.reveliolabs.com/companies/bdo-canada/employees",
+        "https://www.glassdoor.com/job-listing/co-op-or-intern-technology-risk-assurance-summer-2026-bdo-JV_IC2281069_KO0,53_KE54,57.htm?jl=1009970067074",
+        "https://www.glassdoor.ca/job-listing/co-op-or-intern-implementation-consultant-bdo-JV_IC2281069_KO0,41_KE42,45.htm?jl=1009055313222",
+        "https://ca.prosple.com/graduate-employers/bdo-canada/jobs-internships/cloud-analyst-co-opintern",
+        "https://ca.indeed.com/q-bdo-cloud-jobs.html",
+        "https://www.bdo.ca/services/bdo-digital/strategic-alliances/bdo-microsoft",
+        "https://www.bdo.ca/services/bdo-digital/application-development-modernization",
+        "https://leadiq.com/c/bdo-canada/5a1d7e412400002400581be4",
+        "https://www.glassdoor.com/Reviews/BDO-people-Reviews-EI_IE7508.0,3_KH4,10.htm",
+        "https://www.glassdoor.com/Reviews/BDO-accounting-firm-Reviews-EI_IE7508.0,3_KH4,19.htm",
+        "https://www.teamblind.com/company/BDO-Canada/reviews",
+        "https://www.glassdoor.com/Reviews/BDO-high-turnover-Reviews-EI_IE7508.0,3_KH4,17.htm"
+      ],
+      "confidence": "medium"
+    }
+  }
+}

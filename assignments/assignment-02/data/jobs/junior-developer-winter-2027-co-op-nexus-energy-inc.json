@@ -1,0 +1,161 @@
+{
+  "slug": "junior-developer-winter-2027-co-op-nexus-energy-inc",
+  "extracted_at": "2026-12-09T12:46:09.981552",
+  "today_used": "2026-12-09",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "posting": {
+    "title": "Junior Developer - Winter 2027 Co-op",
+    "company": "Nexus Energy Inc.",
+    "location": "Toronto, ON, Canada",
+    "remote_status": "onsite",
+    "employment_type": "full_time",
+    "term": "Winter 2027",
+    "posting_date_evidence": "Reposted 1 month ago",
+    "posting_date_kind": "relative",
+    "posted_date": null,
+    "posting_age_days": 30,
+    "required_skills": [
+      "Python",
+      "Go",
+      "TypeScript",
+      "JavaScript",
+      "Object-oriented programming",
+      "SQL",
+      "Relational databases",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Web development",
+      "REST APIs"
+    ],
+    "soft_skills": [
+      "Analytical skills",
+      "Problem solving",
+      "Communication",
+      "Teamwork",
+      "Ability to work independently"
+    ],
+    "seniority": "intern_coop",
+    "experience_years_min": null,
+    "experience_text": "Currently enrolled in a post-secondary program in Computer Science, Software Engineering, Computer Engineering, Information Technology, Data Science, Artificial Intelligence/Machine Learning, or a related field.",
+    "education": "Currently enrolled in a post-secondary program in Computer Science, Software Engineering, Computer Engineering, Information Technology, Data Science, Artificial Intelligence/Machine Learning, or a related field",
+    "equivalent_experience_accepted": false,
+    "salary": {
+      "min_amount": 20.0,
+      "max_amount": 22.0,
+      "currency": "CAD",
+      "period": "hour",
+      "raw_text": "20 CAD/hr - 22 CAD/hr",
+      "source": "employer"
+    },
+    "responsibilities": [
+      "Assist in the design, development, testing, and maintenance of internal applications and software solutions",
+      "Support database development, data integration, and automation projects",
+      "Develop and enhance web applications, APIs, and reporting tools",
+      "Troubleshoot and resolve software defects and application issues",
+      "Create and maintain technical documentation for developed solutions",
+      "Participate in code reviews and collaborate with team members on development initiatives",
+      "Assist with system integration projects and process improvements",
+      "Research and evaluate emerging AI technologies and tools",
+      "Support AI-related proof-of-concept projects, including data preparation, prompt engineering, and workflow automation"
+    ],
+    "application_instructions": null,
+    "sensitive_info_requested": [],
+    "extraction_notes": "Posting is marked 'No longer accepting applications' and shows 'Reposted 1 month ago' (age taken as 30 days at capture). The 'AI Disclosure' section is a company statement about its hiring process, not an instruction to an AI reviewer. Salary appears both in the header ('20 CAD/hr - 22 CAD/hr') and body ('$20.00–$22.00 per hour'); the header form is quoted verbatim. 'Database technologies' under Nice to Have was not listed separately as a preferred skill because relational databases are already a stated requirement."
+  },
+  "age": {
+    "posting_age_days": 30,
+    "basis": "relative_to_capture",
+    "posted_date": "2026-11-09",
+    "llm_value": 30,
+    "note": "30 days before capture 2026-12-09 -> posted 2026-11-09; today 2026-12-09"
+  },
+  "source": {
+    "file_name": "nexus-energy-junior-developer-coop.pdf",
+    "sha256": "a1552afcf60d54d561dba8ec26a4d5edc794bb996f34d534e6f95066503b6bde",
+    "pages": 4,
+    "char_count": 5595,
+    "truncated": false,
+    "capture_date": "2026-12-09",
+    "capture_date_source": "pdf_metadata",
+    "emails": [],
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4463495384/"
+    ]
+  },
+  "research": {
+    "status": "ok",
+    "error": null,
+    "researched_at": "2026-12-09T12:46:09.988165",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "queries": [
+      "\"Nexus Energy Inc.\" Toronto company",
+      "\"Nexus Energy\" Toronto layoffs OR funding OR acquisition 2026",
+      "\"Nexus Energy Inc.\" Toronto reviews employees Glassdoor",
+      "\"Nexus Energy\" Toronto co-op OR intern OR \"junior developer\"",
+      "\"Nexus Energy Inc\" electricity trading Toronto news 2026",
+      "nexusenergy.com \"Nexus Energy\" about company"
+    ],
+    "result": {
+      "company_summary": "Nexus Energy Inc. is a privately held, Toronto-based energy company founded in 2017 that provides wholesale electricity trading, market analysis, risk management and energy solutions, moving electricity across Eastern Canada and the Northeastern United States. It also describes itself as investing in Ontario-based generation assets and is the proponent of the Lily Lake Storage Project. It is a small firm, with directory estimates of roughly 10–50 employees and revenue around $5.1–5.8M.",
+      "industry": "Energy — wholesale electricity trading, risk management and energy solutions",
+      "size": "Small; directories list 10–50 employees (estimates of ~25–36 headcount)",
+      "headquarters": "4789 Yonge St, Suite 916, Toronto, Ontario, Canada",
+      "website": "https://www.nexusenergy.com",
+      "recent_news": [
+        {
+          "headline": "Nexus Energy Inc. joins the North American Energy Markets Association (NAEMA)",
+          "date": null,
+          "summary": "The company announced it became a Market Member of NAEMA, describing itself as a leading player in Toronto's wholesale electricity industry and stating plans to expand into retail and invest in Ontario-based generation assets. The item appears on the company's news page among older announcements, not within the last 12 months.",
+          "url": "https://www.nexusenergy.com/About-Us/Company-News/NEW-MARKET-MEMBER-NEXUS-ENERGY-INC"
+        }
+      ],
+      "culture_signals": [
+        {
+          "signal": "The company describes its structure as 'open, integrated, and horizontal,' positioning itself as more agile and less bureaucratic than larger energy firms.",
+          "sentiment": "positive",
+          "source_url": "https://www.nexusenergy.com/About-Us"
+        },
+        {
+          "signal": "One aggregator's headcount card shows 36 employees now, with a slight recent decline (−2 quarterly, −1 monthly); at this company size this is weak evidence rather than a clear layoff signal.",
+          "sentiment": "mixed",
+          "source_url": "https://tavily.com/knowledge/company/HWf4j9li7rAD"
+        }
+      ],
+      "applicant_insights": [
+        "The posting discloses pay of CA$20.00–$22.00/hour for a Winter term co-op in the IT Infrastructure department, on-site in Toronto, and explicitly calls it 'a supervised, entry-level student placement.'",
+        "The same role appears on the company's own careers page with 'DATE POSTED 04/14/2026' — unusually early for a Winter 2027 term, so it may be a repost; worth confirming term dates with HR.",
+        "The LinkedIn listing is posted by an in-house HR contact (Ramnik Lalli, Human Resources at Nexus Energy Inc.), and the role also appears on nexusenergy.com/Careers, indicating a direct employer rather than a staffing agency.",
+        "Responsibilities (internal applications, databases, APIs, reporting, automation) suggest a small internal IT team rather than a product engineering org, so expect generalist work.",
+        "No tech stack, interview process, or return-offer information is publicly available; these would need to be asked in the interview."
+      ],
+      "concerns": [
+        "No employee reviews, engineering blog posts, or co-op/intern reviews exist for this specific company; Glassdoor and Indeed results were for different firms (Nexus Energy Services, Nexus Energy Systems) and should not be applied here.",
+        "No news coverage of this Toronto entity in the last 12 months was found (no layoffs, funding, or acquisition news).",
+        "Name-collision risk: searches for 'Nexus Energy' return unrelated companies such as Nexus Energía (Barcelona, acquired by Sojitz), Nexus Renewables (Toronto), and Nexus Cooperative.",
+        "At ~25–36 employees, there is likely no formal intern program or mentorship ladder, and culture cannot be verified before accepting."
+      ],
+      "sources": [
+        "https://tavily.com/knowledge/company/HWf4j9li7rAD",
+        "https://www.materialtransition.com/library/companies/nexus-energy-inc-87hs1ek3jj",
+        "https://ca.linkedin.com/jobs/view/land-agent-at-nexus-energy-inc-4349607183",
+        "https://www.naema.com/news/new-market-member-%E2%80%93-nexus-energy-inc",
+        "https://www.zoominfo.com/c/nexus-energy-inc/458613854",
+        "https://www.datanyze.com/companies/nexus-energy/458613854",
+        "https://rocketreach.co/nexus-energy-inc-profile_b454bd8efc9deba8",
+        "https://www.glassdoor.com/Overview/Working-at-Nexus-Energy-Services-EI_IE9130805.11,32.htm",
+        "https://www.indeed.com/cmp/Nexus-Energy-Systems/reviews",
+        "https://ca.linkedin.com/jobs/view/junior-developer-winter-2027-co-op-at-nexus-energy-inc-4463495384",
+        "https://www.nexusenergy.com/Careers",
+        "https://www.nexusenergy.com/About-Us/Company-News/NEW-MARKET-MEMBER-NEXUS-ENERGY-INC",
+        "https://www.nexusenergy.com/About-Us/Company-News",
+        "https://www.nexusenergy.com/About-Us/Our-Story",
+        "https://www.nexusenergy.com/About-Us",
+        "https://www.nexusenergy.com/Projects",
+        "https://tracxn.com/d/companies/nexusenergia/__O2GwO5p0koi8U1457Dx07XEGWimnSfYy2C7jwieLnyo",
+        "https://pitchbook.com/profiles/company/454908-88"
+      ],
+      "confidence": "medium"
+    }
+  }
+}

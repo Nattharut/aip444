@@ -1,0 +1,516 @@
+{
+  "source": {
+    "file_name": "resume.pdf",
+    "sha256": "e3409899122315f4931aacfc1b88eaf5de74e112c34a93b788ca7edb6714c5c2",
+    "type": "pdf"
+  },
+  "extracted_at": "2026-12-09T13:04:34.839672",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "resume": {
+    "summary": "Computer Programming and Analysis student at Seneca Polytechnic (GPA 3.9) with an earlier Nanotechnology Engineering degree from Chulalongkorn University. Builds web applications in React, TypeScript, Node.js and PostgreSQL and data dashboards in Python; currently frontend developer and UI designer on a five-person deepfake detection capstone. Previously spent two and a half years as a senior engineer at Charoen Pokphand Foods, running schedules, budgets and vendor reviews and reporting to executives.",
+    "hard_skills": [
+      {
+        "name": "Python",
+        "category": "language",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "SQL",
+        "category": "language",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Java",
+        "category": "language",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "C",
+        "category": "language",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "C++",
+        "category": "language",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "JavaScript",
+        "category": "language",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "TypeScript",
+        "category": "language",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Project: Deepfake Detection App"
+      },
+      {
+        "name": "HTML5",
+        "category": "language",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "CSS3",
+        "category": "language",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "React",
+        "category": "framework",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Project: Deepfake Detection App"
+      },
+      {
+        "name": "Node.js",
+        "category": "framework",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Project: Receipt Management Web App"
+      },
+      {
+        "name": "Express",
+        "category": "framework",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Projects: Receipt Management Web App, Book Search App"
+      },
+      {
+        "name": "Next.js",
+        "category": "framework",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Book Search App"
+      },
+      {
+        "name": "EJS",
+        "category": "framework",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "REST/JSON",
+        "category": "methodology",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "database",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Project: Receipt Management Web App"
+      },
+      {
+        "name": "MySQL",
+        "category": "database",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "MongoDB",
+        "category": "database",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Project: Book Search App"
+      },
+      {
+        "name": "Sequelize",
+        "category": "library",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Mongoose",
+        "category": "library",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Power BI",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Excel",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Senior Engineer at Charoen Pokphand Foods"
+      },
+      {
+        "name": "PowerPoint",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Senior Engineer at Charoen Pokphand Foods"
+      },
+      {
+        "name": "Data wrangling",
+        "category": "methodology",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Data review",
+        "category": "methodology",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Statistics",
+        "category": "methodology",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Git",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "GitHub Actions",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Cypress",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "VS Code",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Jira",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "SDLC",
+        "category": "methodology",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Agile",
+        "category": "methodology",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Linux",
+        "category": "platform",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "macOS",
+        "category": "platform",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Cloud concepts",
+        "category": "cloud",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section (basic cloud concepts)"
+      },
+      {
+        "name": "Figma",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Project: Deepfake Detection App"
+      },
+      {
+        "name": "SketchUp",
+        "category": "tool",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Quality control",
+        "category": "methodology",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section; Senior Engineer at Charoen Pokphand Foods"
+      },
+      {
+        "name": "Requirements and specifications documentation",
+        "category": "methodology",
+        "listed_in_skills_section": true,
+        "evidence": "Skills section"
+      },
+      {
+        "name": "Cloudinary",
+        "category": "cloud",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Receipt Management Web App (image uploads)"
+      },
+      {
+        "name": "Pusher",
+        "category": "tool",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Receipt Management Web App (live chat)"
+      },
+      {
+        "name": "Passport JWT",
+        "category": "library",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Book Search App (Passport JWT authentication)"
+      },
+      {
+        "name": "JWT authentication",
+        "category": "methodology",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Book Search App (JWT authentication, guarded private pages)"
+      },
+      {
+        "name": "Open Library API",
+        "category": "tool",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Book Search App (Open Library API)"
+      },
+      {
+        "name": "SCADA",
+        "category": "tool",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Data Visualization Dashboard"
+      },
+      {
+        "name": "YOLO",
+        "category": "framework",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Data Visualization Dashboard"
+      },
+      {
+        "name": "UI/UX design",
+        "category": "methodology",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Deepfake Detection App (UI/UX designer, Figma designs, style guide)"
+      },
+      {
+        "name": "Design systems and component libraries",
+        "category": "methodology",
+        "listed_in_skills_section": false,
+        "evidence": "Project: Deepfake Detection App (shared component library with design tokens)"
+      }
+    ],
+    "soft_skills": [
+      {
+        "skill": "Cross-functional communication",
+        "evidence": "Senior Engineer at Charoen Pokphand Foods: acted as the technical link between engineering and business administration teams; reported project status and recommendations to executives."
+      },
+      {
+        "skill": "Project leadership",
+        "evidence": "Senior Engineer at Charoen Pokphand Foods: led solution delivery projects from planning through rollout, owning schedules, budgets and quality control."
+      },
+      {
+        "skill": "Vendor evaluation and decision making",
+        "evidence": "Senior Engineer at Charoen Pokphand Foods: evaluated vendors and recommended which systems to adopt."
+      },
+      {
+        "skill": "Teamwork and collaboration",
+        "evidence": "Deepfake Detection App: frontend developer and UI/UX designer on a 5-person capstone team."
+      },
+      {
+        "skill": "Attention to detail",
+        "evidence": "Deepfake Detection App: fixed the colour contrast issues a UI audit found; Skills section lists quality control checks."
+      },
+      {
+        "skill": "User-focused communication",
+        "evidence": "Data Visualization Dashboard: delivered visual dashboards built for non-technical audiences."
+      },
+      {
+        "skill": "Initiative and entrepreneurship",
+        "evidence": "Entrepreneurship Intern at Seneca HELIX: took StockMate from validation to prototype and planned a four-phase roadmap within a 13-week program."
+      },
+      {
+        "skill": "Market and competitive analysis",
+        "evidence": "Entrepreneurship Intern: compared StockMate feature by feature against existing inventory and grocery apps."
+      }
+    ],
+    "experience": [
+      {
+        "role": "Entrepreneurship Intern",
+        "organization": "Seneca HELIX, Toronto",
+        "start": "Jan 2026",
+        "end": "Apr 2026",
+        "duration_months": 3,
+        "responsibilities": [
+          "Product validation, prototyping and business model planning for a home inventory app."
+        ],
+        "achievements": [
+          "Took StockMate, a home inventory app idea, from validation to prototype in Seneca's 13-week Entrepreneurial Work-Integrated Learning (EWIL) program, coached through the HELIX incubator.",
+          "Built a working prototype that logs groceries from photos and predicts when each item will run out from its usage history, tested on sample data before adding a database.",
+          "Planned a free-to-use business model funded by 3 to 10% retailer referral commissions and in-app ads, and compared StockMate feature by feature against existing inventory and grocery apps.",
+          "Planned a four-phase roadmap: core features, retailer API integration, a 500-user closed beta, then launch in Ontario."
+        ],
+        "technologies": []
+      },
+      {
+        "role": "Senior Engineer",
+        "organization": "Charoen Pokphand Foods",
+        "start": "Sep 2021",
+        "end": "Apr 2024",
+        "duration_months": 31,
+        "responsibilities": [
+          "Solution delivery project leadership, vendor evaluation, implementation testing and executive reporting."
+        ],
+        "achievements": [
+          "Led solution delivery projects from planning through rollout, owning schedules, budgets and quality control.",
+          "Acted as the technical link between engineering and business administration teams on application and system rollouts.",
+          "Evaluated vendors and recommended which systems to adopt, then handled implementation testing and environment setup.",
+          "Reported project status and recommendations to executives in Excel and PowerPoint."
+        ],
+        "technologies": [
+          "Excel",
+          "PowerPoint"
+        ]
+      },
+      {
+        "role": "Research Intern",
+        "organization": "National Metal and Materials Technology Center, Bangkok",
+        "start": "Nov 2020",
+        "end": "Apr 2021",
+        "duration_months": 6,
+        "responsibilities": [
+          "Supported senior researchers on a PFAS removal project and wrote literature reviews."
+        ],
+        "achievements": [
+          "Compared filtration methods on effectiveness and cost for industrial use in a project to remove PFAS from landfill leachate.",
+          "Wrote literature reviews on socioeconomic analysis and pesticide detection."
+        ],
+        "technologies": []
+      }
+    ],
+    "education": [
+      {
+        "credential": "Computer Programming and Analysis (Advanced Diploma)",
+        "field": "Computer Programming and Analysis",
+        "institution": "Seneca Polytechnic, Toronto",
+        "end": "present",
+        "status": "in_progress",
+        "relevant_coursework": []
+      },
+      {
+        "credential": "Bachelor of Engineering",
+        "field": "Nanotechnology Engineering",
+        "institution": "Chulalongkorn University, Bangkok",
+        "end": "2021",
+        "status": "completed",
+        "relevant_coursework": []
+      }
+    ],
+    "certifications": [],
+    "projects": [
+      {
+        "name": "Deepfake Detection App",
+        "description": "Frontend developer and UI/UX designer on a 5-person Seneca capstone team building a web app that screens uploaded images for signs of AI generation and explains the result with a confidence score.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Figma"
+        ],
+        "outcomes": [
+          "Built the React and TypeScript frontend from the team's Figma designs: 9 screens covering sign-up, email verification, image upload, results, saved history and profile.",
+          "Created a shared component library (buttons, form fields, score dial, verdict badge, toasts) with design tokens and a style guide page, then fixed the colour contrast issues a UI audit found.",
+          "Put detection behind an interface so the mock detector can be swapped for the backend model without changing any screen."
+        ]
+      },
+      {
+        "name": "Receipt Management Web App",
+        "description": "Receipt tracking app with three user roles (administrator, auditor, field staff), where each role only sees receipts for its region or assigned auditor.",
+        "technologies": [
+          "Node.js",
+          "Express",
+          "PostgreSQL",
+          "Cloudinary",
+          "Pusher"
+        ],
+        "outcomes": [
+          "Wrote 34 of the project's 41 commits.",
+          "Added receipt image uploads to Cloudinary, a live chat thread on each receipt using Pusher, and password resets by email.",
+          "Exported each receipt as PDF, Excel, JSON, or a ZIP bundled with its images."
+        ]
+      },
+      {
+        "name": "Book Search App",
+        "description": "Seneca course app in Next.js that searches the Open Library API, with paged results and saved favourites.",
+        "technologies": [
+          "Next.js",
+          "Express",
+          "MongoDB",
+          "Passport JWT",
+          "Open Library API"
+        ],
+        "outcomes": [
+          "Wrote the Express user API with Passport JWT authentication and MongoDB, and guarded private pages on the client."
+        ]
+      },
+      {
+        "name": "Data Visualization Dashboard",
+        "description": "Data visualization dashboard integrating live process data from SCADA systems to support infrastructure decisions.",
+        "technologies": [
+          "Python",
+          "SCADA",
+          "YOLO"
+        ],
+        "outcomes": [
+          "Applied analytical methods to find patterns in the data and improve efficiency.",
+          "Delivered visual dashboards built for non-technical audiences."
+        ]
+      }
+    ],
+    "keywords": [
+      "Computer Programming and Analysis",
+      "Frontend Developer",
+      "UI/UX Designer",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Next.js",
+      "PostgreSQL",
+      "MongoDB",
+      "Python",
+      "Data Visualization",
+      "Dashboards",
+      "Deepfake Detection",
+      "AI-generated image detection",
+      "REST APIs",
+      "JWT authentication",
+      "Agile",
+      "SDLC",
+      "Git",
+      "GitHub Actions",
+      "Cypress",
+      "Figma",
+      "Power BI",
+      "Solution delivery",
+      "Vendor evaluation",
+      "Project management",
+      "Stakeholder reporting",
+      "Prototyping",
+      "Product validation"
+    ],
+    "domain_expertise": [
+      "Web application development",
+      "AI-generated image / deepfake detection",
+      "Data visualization and dashboards",
+      "Retail and grocery inventory",
+      "Agribusiness and food industry systems",
+      "Nanotechnology and materials research",
+      "Entrepreneurship and product validation"
+    ],
+    "total_experience_years": 2.6
+  }
+}

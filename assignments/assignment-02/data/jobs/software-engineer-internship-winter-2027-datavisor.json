@@ -1,0 +1,218 @@
+{
+  "slug": "software-engineer-internship-winter-2027-datavisor",
+  "extracted_at": "2026-12-09T12:44:48.698675",
+  "today_used": "2026-12-09",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "posting": {
+    "title": "Software Engineer Internship - Winter 2027",
+    "company": "DataVisor",
+    "location": "Toronto, ON, Canada (Remote)",
+    "remote_status": "remote",
+    "employment_type": "full_time",
+    "term": "Winter 2027",
+    "posting_date_evidence": "1 month ago",
+    "posting_date_kind": "relative",
+    "posted_date": null,
+    "posting_age_days": 30,
+    "required_skills": [
+      "Java",
+      "Spring",
+      "MySQL",
+      "SQL",
+      "Data structures",
+      "Algorithms",
+      "Operating systems",
+      "Networking",
+      "System design",
+      "Testing",
+      "Automation",
+      "CI/CD"
+    ],
+    "preferred_skills": [
+      "Kafka",
+      "ClickHouse",
+      "YugabyteDB",
+      "Spark",
+      "Flink",
+      "Machine Learning",
+      "LLMs",
+      "Kubernetes",
+      "AWS",
+      "Bash",
+      "Python"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Collaboration"
+    ],
+    "seniority": "intern_coop",
+    "experience_years_min": null,
+    "experience_text": null,
+    "education": null,
+    "equivalent_experience_accepted": false,
+    "salary": {
+      "min_amount": 20.0,
+      "max_amount": 25.0,
+      "currency": "CAD",
+      "period": "hour",
+      "raw_text": "Competitive hourly rate, range 20-25 CAD per hour",
+      "source": "employer"
+    },
+    "responsibilities": [
+      "Build and enhance real-time anti-fraud systems processing large-scale data",
+      "Develop and optimize backend services, internal tools, and validation frameworks",
+      "Contribute to distributed system components across multi-region cloud environments",
+      "Use big-data technologies (Spark, Hadoop, ClickHouse, Yugabyte) to build scalable pipelines",
+      "Build real-time data workflows using Kafka, Flink, and related technologies",
+      "Maintain development, testing, and delivery frameworks with a focus on quality and scalability"
+    ],
+    "application_instructions": null,
+    "sensitive_info_requested": [],
+    "extraction_notes": "Two different pay figures appear: the LinkedIn header shows '40K CAD/yr - 50K CAD/yr' while the employer's benefits section states 'Competitive hourly rate, range 20-25 CAD per hour'; the hourly employer figure was used as salary.raw_text. The posting is listed as Toronto, ON but also tagged 'Remote'. The page shows 'Application submitted' status, indicating the viewer already applied. No posting date beyond the relative '1 month ago' label."
+  },
+  "age": {
+    "posting_age_days": 30,
+    "basis": "relative_to_capture",
+    "posted_date": "2026-11-09",
+    "llm_value": 30,
+    "note": "30 days before capture 2026-12-09 -> posted 2026-11-09; today 2026-12-09"
+  },
+  "source": {
+    "file_name": "datavisor-software-engineer-intern.pdf",
+    "sha256": "5fe1da660d6065726893458f2ef3f2fe744aa842e7e1436191e4be8f17ace71b",
+    "pages": 2,
+    "char_count": 3393,
+    "truncated": false,
+    "capture_date": "2026-12-09",
+    "capture_date_source": "pdf_metadata",
+    "emails": [],
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4488038701/"
+    ]
+  },
+  "research": {
+    "status": "ok",
+    "error": null,
+    "researched_at": "2026-12-09T12:44:48.699950",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "queries": [
+      "\"DataVisor\" fraud detection company headquarters employees",
+      "\"DataVisor\" layoffs OR funding OR acquisition 2026",
+      "\"DataVisor\" Glassdoor reviews intern co-op Toronto",
+      "\"DataVisor\" Toronto office engineering blog",
+      "\"DataVisor\" employee reviews \"work life balance\" CEO Patrick Harr"
+    ],
+    "result": {
+      "company_summary": "DataVisor is a privately held AI/ML SaaS company founded in 2013 that sells a real-time fraud detection and anti-money-laundering (AML) platform to financial institutions, payment providers and digital businesses. It is headquartered in Mountain View, California, with roughly 156–160 employees, and is currently building out Canadian engineering hiring (Toronto/Vancouver), which is the context for this Toronto-remote internship posting.",
+      "industry": "Software development / AI & machine learning — fraud detection, financial crime prevention, cybersecurity, fintech",
+      "size": "~156–160 employees (2026 profiles); note ZipRecruiter's copy of this posting says '1–10 Employees', which conflicts with all other sources and appears to be boilerplate error",
+      "headquarters": "967 N Shoreline Blvd, Mountain View, California 94043, US",
+      "website": null,
+      "recent_news": [
+        {
+          "headline": "Patrick Harr joined DataVisor as CEO",
+          "date": "2026-05-28",
+          "summary": "Leadership change announced around May 2026; Harr described as a five-time venture-backed technology CEO, framed as scaling the company's fraud/financial-crime mission in the AI era.",
+          "url": "https://www.linkedin.com/posts/datavisor_today-marks-an-exciting-new-chapter-for-datavisor-activity-7465423775912624129-2DuN"
+        },
+        {
+          "headline": "DataVisor brings conversational AI agents to fraud and AML operations",
+          "date": "2026-04-14",
+          "summary": "Product launch of agentic/conversational AI for fraud and AML operations, covered by Help Net Security.",
+          "url": "https://www.owler.com/company/datavisor"
+        },
+        {
+          "headline": "DataVisor cuts financial crime solution deployment from months to days with agentic AI",
+          "date": "2026-10",
+          "summary": "Feature launch claiming dramatically faster deployment of its financial crime solution.",
+          "url": "https://mandos.io/data/companies/datavisor"
+        },
+        {
+          "headline": "Navan partners with DataVisor to strengthen real-time fraud protection",
+          "date": "2026-08-11",
+          "summary": "Partnership announcement covered by Financial IT.",
+          "url": "https://www.owler.com/company/datavisor"
+        },
+        {
+          "headline": "Reported $40M growth equity round",
+          "date": "2026-03",
+          "summary": "Indexed.vc lists a $40.0M Growth Equity round in March 2026 and $225.0M total raised; this conflicts with other sources reporting $94.5M total (Tracxn, Owler, Mandos, LeadWave) and $76M (tear sheet). Treat as unconfirmed.",
+          "url": "https://indexed.vc/companies/datavisor"
+        },
+        {
+          "headline": "Canadian engineering expansion",
+          "date": "2026-11 (first seen ~3 weeks before 2026-12-09)",
+          "summary": "14 open roles overall, including Senior Infrastructure Engineer - Toronto (CA$120K–150K) and Infrastructure Engineer, Junior/New Grad (Toronto, CA$80K–120K), suggesting the Toronto team is being built out now.",
+          "url": "https://www.theantijobboard.com/startups/companies/datavisor"
+        }
+      ],
+      "culture_signals": [
+        {
+          "signal": "Glassdoor page exists with 2 salaries submitted for Toronto, but review text and ratings are gated behind sign-in; no review content could be read.",
+          "sentiment": "negative",
+          "source_url": "https://www.glassdoor.ca/Salary/DataVisor-Toronto-Salaries-EI_IE1053603.0,9_IL.10,17_IM976.htm"
+        },
+        {
+          "signal": "AmbitionBox lists 0 reviews for DataVisor — no employee review data available there.",
+          "sentiment": "negative",
+          "source_url": "https://www.ambitionbox.com/overview/datavisor-overview"
+        },
+        {
+          "signal": "Simplify Jobs shows a 'C-' overall company rating (methodology unclear).",
+          "sentiment": "negative",
+          "source_url": "https://simplify.jobs/c/DataVisor"
+        },
+        {
+          "signal": "No engineering blog posts surfaced in any search; no intern or co-op reviews found.",
+          "sentiment": "negative",
+          "source_url": null
+        },
+        {
+          "signal": "A sibling posting — Fraud & AML Strategy Co-op (BS/MS Students) - Canada, remote, US$20–25/hr — suggests a structured co-op program with posted pay bands.",
+          "sentiment": "positive",
+          "source_url": "https://www.glassdoor.ca/job-listing/fraud-aml-strategy-co-op-bs-ms-students-canada-datavisor-JV_KO0,46_KE47,56.htm?jl=1009977587959"
+        }
+      ],
+      "applicant_insights": [
+        "This appears to be a direct employer posting, not a staffing agency: the same role appears on ZipRecruiter, Indeed and Glassdoor under DataVisor's own name, and DataVisor's careers listings include other Toronto engineering roles.",
+        "Tech stack in the posting is consistent with the company's real platform: Toronto infrastructure roles list AWS, Kubernetes, Terraform, Kafka/streaming, Java, Go, Python, Prometheus/Grafana, matching the intern posting's Spark/Hadoop/ClickHouse/Yugabyte/Flink big-data stack.",
+        "Interview process is not documented in any search result — no candidate write-ups surfaced; assume a standard recruiter screen plus technical rounds but this is unconfirmed.",
+        "Intern salary is not stated in the posting; indicative only: the sibling co-op posting shows US$20–25/hr, and Indeed shows a $40,000–$50,000/yr band on a DataVisor Toronto listing.",
+        "Location caveat: the posting says Toronto, ON (Remote), but one Remotive listing tags DataVisor's HQ as 'Toronto, Canada' for a role, conflicting with the Mountain View HQ — worth confirming with the recruiter whether you must be Ontario-based.",
+        "No layoffs or hiring freezes were found in any search result.",
+        "Watch-outs: small headcount (~160) means limited structure, and the CEO is only ~7 months into the role, which may mean shifting priorities; funding totals are reported inconsistently across sources."
+      ],
+      "concerns": [
+        "Culture and employee-review data is essentially unavailable (Glassdoor gated, AmbitionBox empty), so workplace quality cannot be assessed.",
+        "Funding figures conflict materially across sources ($76M vs $94.5M vs $225M including a claimed $40M March 2026 round), so financial runway cannot be reliably judged.",
+        "ZipRecruiter's company-size field for this posting ('1–10 Employees') is inconsistent with all other sources and should be disregarded.",
+        "Conflicting HQ/location tags (Mountain View vs Toronto) create ambiguity about the remote-work arrangement."
+      ],
+      "sources": [
+        "https://siliconvalleyinvestclub.com/companies/datavisor/tear-sheet.pdf",
+        "https://leadiq.com/c/datavisor/5a1d9d232300005b008d0036",
+        "https://mycalgaryalberta.ca/employers/datavisor/about",
+        "https://builtin.com/job/data-scientist-fraud-detection-canada/6352912",
+        "https://simplify.jobs/c/DataVisor",
+        "https://tracxn.com/d/companies/datavisor/__AO5znukThBlFswoUfcKWTNxeifRaxZIWGNwTSLonaLI/funding-and-investors",
+        "https://www.owler.com/company/datavisor",
+        "https://mandos.io/data/companies/datavisor",
+        "https://indexed.vc/companies/datavisor",
+        "https://www.glassdoor.ca/job-listing/fraud-aml-strategy-co-op-bs-ms-students-canada-datavisor-JV_KO0,46_KE47,56.htm?jl=1009977587959",
+        "https://www.ziprecruiter.com/c/datavisor/Job/Software-Engineer-Internship-Winter-2027/-in-Toronto,ON?jid=f1fc874278c402af",
+        "https://ca.indeed.com/q-software-engineer-co-op-l-greater-toronto-area,-on-jobs.html",
+        "https://ca.indeed.com/q-software-engineer-co-op-l-markham,-on-jobs.html",
+        "https://www.glassdoor.ca/Salary/DataVisor-Toronto-Salaries-EI_IE1053603.0,9_IL.10,17_IM976.htm",
+        "https://builtin.com/job/senior-infrastructure-engineer-toronto/12252370",
+        "https://remotive.com/remote/jobs/engineering/senior-infrastructure-engineer-6596257",
+        "https://www.theantijobboard.com/startups/companies/datavisor",
+        "https://ca.linkedin.com/jobs/view/senior-infrastructure-engineer-toronto-at-datavisor-4490792129",
+        "https://startup.jobs/infrastructure-engineer-junior-new-grad-toronto-datavisor-10780752",
+        "https://www.ambitionbox.com/overview/datavisor-overview",
+        "https://getleadwave.io/dossier/datavisor",
+        "https://www.linkedin.com/posts/datavisor_today-marks-an-exciting-new-chapter-for-datavisor-activity-7465423775912624129-2DuN"
+      ],
+      "confidence": "medium"
+    }
+  }
+}

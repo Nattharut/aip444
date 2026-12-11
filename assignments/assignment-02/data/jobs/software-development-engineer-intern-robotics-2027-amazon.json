@@ -1,0 +1,212 @@
+{
+  "slug": "software-development-engineer-intern-robotics-2027-amazon",
+  "extracted_at": "2026-12-09T12:42:28.944876",
+  "today_used": "2026-12-09",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "posting": {
+    "title": "Software Development Engineer Intern, ROBOTICS - 2027",
+    "company": "Amazon",
+    "location": "Toronto, ON, Canada",
+    "remote_status": "onsite",
+    "employment_type": "full_time",
+    "term": "internship",
+    "posting_date_evidence": "Reposted 34 minutes ago",
+    "posting_date_kind": "relative",
+    "posted_date": null,
+    "posting_age_days": 0,
+    "required_skills": [
+      "Java",
+      "Python",
+      "C++",
+      "C#",
+      "Go",
+      "Rust",
+      "TypeScript",
+      "Data structures",
+      "Algorithms",
+      "Object-oriented design",
+      "Microservices",
+      "Distributed systems",
+      "CI/CD"
+    ],
+    "preferred_skills": [
+      "AWS",
+      "SQL",
+      "NoSQL",
+      "Git",
+      "Open source",
+      "AI tools",
+      "SDLC",
+      "Robotics",
+      "Computer vision",
+      "Machine Learning",
+      "Optimization",
+      "Motion planning",
+      "Controls",
+      "Perception",
+      "Autonomous navigation",
+      "Path planning"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Collaboration",
+      "Problem solving",
+      "Analytical skills",
+      "Ability to learn and adapt quickly"
+    ],
+    "seniority": "intern_coop",
+    "experience_years_min": null,
+    "experience_text": "Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript. Experience with data structure implementation, basic algorithm development, and/or object-oriented design principles.",
+    "education": "Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields; must be 18 years of age or older",
+    "equivalent_experience_accepted": false,
+    "salary": {
+      "min_amount": 100810.0,
+      "max_amount": null,
+      "currency": "CAD",
+      "period": "year",
+      "raw_text": "Toronto, ON, CAN - 100,810.00 CAD Annually",
+      "source": "employer"
+    },
+    "responsibilities": [
+      "Collaborate and communicate with cross-disciplinary Amazonians to design, build, and operate products and services",
+      "Design and develop scalable solutions using cloud-native architectures and microservices in a large distributed computing environment",
+      "Participate in code reviews and contribute to technical documentation",
+      "Build and maintain resilient distributed systems that are scalable, fault-tolerant, and cost-effective",
+      "Leverage and contribute to GenAI and AI-powered tools to enhance development productivity",
+      "Write clean, maintainable code following best practices and design patterns",
+      "Work in an agile environment practicing CI/CD, including on-call duties",
+      "Monitor, troubleshoot, and resolve production issues",
+      "Design, develop and test software components that interact with fulfillment center technologies such as robotics, material handling equipment, computer vision, and cloud services"
+    ],
+    "application_instructions": "Apply via LinkedIn. By applying to this role you would be considered for Software Development Engineer summer intern and spring/fall co-op roles on various Robotics teams. You will be able to provide your preference of location and start date during the application process.",
+    "sensitive_info_requested": [],
+    "extraction_notes": "Posting date appears only as a relative LinkedIn label (\"Reposted 34 minutes ago\"), taken as age 0 at capture. Salary is described as the starting pay listed for Toronto, ON, CAN and is attributed to the employer (Amazon Development Centre Canada ULC), though it is a single annual figure with no range. The posting covers a pool of SDE summer intern and spring/fall co-op roles across various Robotics teams; final location and start dates are confirmed at offer. Job ID: A10535280. The page also contains LinkedIn UI clutter (\"Use AI to assess how you fit\", \"Tailor my resume\", \"Promoted by hirer\") which was excluded."
+  },
+  "age": {
+    "posting_age_days": 0,
+    "basis": "relative_to_capture",
+    "posted_date": "2026-12-09",
+    "llm_value": 0,
+    "note": "0 days before capture 2026-12-09 -> posted 2026-12-09; today 2026-12-09"
+  },
+  "source": {
+    "file_name": "amazon-sde-intern-robotics.pdf",
+    "sha256": "7cfa706ca43c8306f97e1c9de8f8cf61b6d22fc7c6d872a861c66ad1d946c7de",
+    "pages": 3,
+    "char_count": 8506,
+    "truncated": false,
+    "capture_date": "2026-12-09",
+    "capture_date_source": "pdf_metadata",
+    "emails": [],
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4465355392/",
+      "https://amazon.jobs/en/teams/amazon-robotics",
+      "https://www.aboutamazon.com/news/operations/amazon-robotics-robots-fulﬁllment-center",
+      "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model",
+      "https://amazon.jobs/content/en/how-we-hire/accommodations"
+    ]
+  },
+  "research": {
+    "status": "ok",
+    "error": null,
+    "researched_at": "2026-12-09T12:42:28.946471",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "queries": [
+      "\"Amazon\" Toronto robotics software development engineer intern 2027",
+      "\"Amazon\" layoffs OR hiring 2026 Toronto tech",
+      "\"Amazon\" software development engineer intern review co-op Glassdoor",
+      "\"Amazon Robotics\" 2026 news million robots AI foundation model",
+      "\"Amazon Development Centre Canada\" Toronto office employees engineering"
+    ],
+    "result": {
+      "company_summary": "Amazon is a global technology and e-commerce company; this role sits within Amazon Robotics, its warehouse-automation division, which builds robotic systems (Proteus, Cardinal, Vulcan) deployed in fulfillment centers and, as of April 2026, had deployed over 1 million robots across 300+ operations centers, coordinated by a generative-AI fleet model called DeepFleet. The employer of record for the Toronto role is Amazon Development Centre Canada ULC (Toronto office labeled \"K03\" in listings). The posting is a direct Amazon posting, not a staffing agency.",
+      "industry": "Technology / e-commerce; warehouse robotics and automation (Amazon Robotics)",
+      "size": null,
+      "headquarters": null,
+      "website": null,
+      "recent_news": [
+        {
+          "headline": "Amazon cut ~16,000 corporate roles in January 2026, after ~14,000 in late 2025 (~30,000 total, ~10% of corporate staff)",
+          "date": "2026-01",
+          "summary": "Stated reasons included reducing layers/bureaucracy and more AI. On 28 January 2026 Amazon said hiring would continue in strategic areas and that most affected US employees would get 90 days to look for another internal role.",
+          "url": "https://techprana.org/blog/tech-layoffs-2026-companies-hiring-again"
+        },
+        {
+          "headline": "Amazon says it will hire ~11,000 software developers and interns in 2026",
+          "date": "2026",
+          "summary": "Reports frame the cuts as reshaping headcount rather than shrinking overall; Amazon plans to hire about 11,000 software engineers, interns and other technical staff in 2026.",
+          "url": "https://sea.peoplemattersglobal.com/news/strategic-hr/after-30000-layoffs-amazon-says-it-will-hire-11000-engineers-in-2026-49486"
+        },
+        {
+          "headline": "Amazon reported ~95 open roles across three Toronto offices",
+          "date": "2026",
+          "summary": "Curiocity reported Amazon was hiring for 95 full-time roles across three Toronto offices.",
+          "url": "https://curiocity.com/amazon-jobs-hiring-toronto-2026"
+        },
+        {
+          "headline": "Amazon's Frontier AI & Robotics (FAR) group introduced FAR-1, a 62-billion-parameter robotics foundation model, around 4 December 2026",
+          "date": "2026-12-04",
+          "summary": "Reportedly running on ~500 robots; Amazon established the Frontier AI & Robotics group in 2025. Figures are largely vendor-sourced/secondary summaries.",
+          "url": "https://www.techarcade.io/amazon-gave-its-robots-one-62-billion-parameter-brain-and-500-already-run-it"
+        },
+        {
+          "headline": "Amazon Robotics deployed DeepFleet, a generative AI foundation model coordinating over one million robots across 300+ fulfillment and sortation centers",
+          "date": "2026-06-30",
+          "summary": "Amazon claims a 10% reduction in robot travel time; described as vendor claims not independently established.",
+          "url": "https://www.aitrace.org/company/amazon-robotics/practice/5b125c6a-d3a3-4009-80c9-a08c86e52b24"
+        }
+      ],
+      "culture_signals": [
+        {
+          "signal": "Amazon overall rated about 3.5/5 on Glassdoor in the Toronto job listings",
+          "sentiment": "mixed",
+          "source_url": "https://www.glassdoor.ca/Job/jobs.htm?sc.occupationParam=Amazon+Development+Centre+Canada+ULC+-+K03&sc.locationSeoString=Toronto&locId=2281069&locT=C"
+        },
+        {
+          "signal": "SDE interns/co-ops are described as owning the entire lifecycle of their code, in an environment where development cycles are measured in weeks, not years; interns are matched to a manager and a mentor",
+          "sentiment": "positive",
+          "source_url": "https://www.glassdoor.com/job-listing/amazon-robotics-software-development-engineer-co-op-and-intern-2026-amazon-JV_IC1154956_KO0,67_KE68,74.htm?jl=1009955732587"
+        },
+        {
+          "signal": "Interns should have no conflicting classes or other employment during the Amazon workday and must have at least one quarter/semester/trimester of study remaining after the internship",
+          "sentiment": "mixed",
+          "source_url": "https://www.glassdoor.ca/Job/jobs.htm?sc.occupationParam=Amazon+Development+Centre+Canada+ULC+-+K03&sc.locationSeoString=Toronto&locId=2281069&locT=C"
+        }
+      ],
+      "applicant_insights": [
+        "Listed pay for this Toronto posting is CAD $100,810 annually (shown as ~$101K); comparable US robotics SDE intern roles are quoted at $47.84–$96.15/hour.",
+        "Skill tags associated with the role include Rust, Go, C#, CI/CD and cloud architecture, matching the posting's cloud-native/microservices and GenAI emphasis.",
+        "The Toronto listing states applicants are considered for SDE summer intern and spring/fall co-op roles across various Robotics teams, so the specific team is not guaranteed.",
+        "One aggregator (Physical AI Jobs) shows this exact title as 'no longer available — we no longer see this opening on the employer's source,' while LinkedIn and Workopolis still list it; verify on amazon.jobs directly. A requisition ID of 10535280 appears in one listing.",
+        "No sourced detail found on the robotics-specific intern interview loop or return-offer rates."
+      ],
+      "concerns": [
+        "Amazon's 2025–26 corporate layoffs (~30,000 roles) create uncertainty, though the company says technical and intern hiring continues.",
+        "The specific Toronto posting may already be closed or filled according to one aggregator; confirm it is live before investing time."
+      ],
+      "sources": [
+        "https://ca.linkedin.com/jobs/view/software-development-engineer-intern-robotics-2027-at-amazon-4465355392",
+        "https://interninsider.me/blog/robotics-internships",
+        "https://www.physicalai.jobs/amazon-robotics/software-development-engineer-intern-robotics-2027-2",
+        "https://www.glassdoor.ca/Job/jobs.htm?sc.occupationParam=Amazon+Development+Centre+Canada+ULC+-+K03&sc.locationSeoString=Toronto&locId=2281069&locT=C",
+        "https://www.workopolis.com/search?q=robotics%2520intern&l=toronto%252c%2520on",
+        "https://curiocity.com/amazon-jobs-hiring-toronto-2026",
+        "https://techprana.org/blog/tech-layoffs-2026-companies-hiring-again",
+        "https://www.landed.jobs/articles/layoffs-and-hiring-at-once",
+        "https://sea.peoplemattersglobal.com/news/strategic-hr/after-30000-layoffs-amazon-says-it-will-hire-11000-engineers-in-2026-49486",
+        "https://claveprep.com/blog/amazon-layoffs-2026-career-transition-guide",
+        "https://www.glassdoor.com/job-listing/amazon-robotics-software-development-engineer-co-op-and-intern-2026-amazon-JV_IC1154956_KO0,67_KE68,74.htm?jl=1009955732587",
+        "https://www.glassdoor.com/Jobs/Amazon-software-development-engineer-aws-amazon-elasticache-Jobs-EI_IE6036.0,6_KO7,59.htm",
+        "https://www.aitrace.org/company/amazon-robotics/practice/5b125c6a-d3a3-4009-80c9-a08c86e52b24",
+        "https://www.techarcade.io/amazon-gave-its-robots-one-62-billion-parameter-brain-and-500-already-run-it",
+        "https://roboticlifestyle.com/deployments/amazon-robotics-million-robot-fleet",
+        "https://baike.baidu.com/en/item/Amazon%20Robotics/5008049",
+        "https://www.linkedin.com/posts/leosu2025_amazon-joins-the-robotics-foundation-model-activity-7535720024024653824-dPJ6",
+        "https://news.ontario.ca/opo/en/2017/06/amazon-creates-800-new-high-tech-jobs-in-ontario.html",
+        "https://www.ziprecruiter.com/e/Amazon-Development-Centre-Canada-Ulc-What-is-Amazon-Development-Centre-Canada-ULC",
+        "https://ca.indeed.com/q-amazon-canada-full-time-l-toronto,-on-jobs.html"
+      ],
+      "confidence": "high"
+    }
+  }
+}

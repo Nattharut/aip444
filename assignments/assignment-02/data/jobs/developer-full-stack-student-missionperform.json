@@ -1,0 +1,195 @@
+{
+  "slug": "developer-full-stack-student-missionperform",
+  "extracted_at": "2026-12-09T12:45:37.786959",
+  "today_used": "2026-12-09",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "posting": {
+    "title": "Developer (Full Stack), Student",
+    "company": "MissionPerform",
+    "location": "Mississauga, ON",
+    "remote_status": "hybrid",
+    "employment_type": "internship_coop",
+    "term": "January to April 2027",
+    "posting_date_evidence": "4 days ago",
+    "posting_date_kind": "relative",
+    "posted_date": null,
+    "posting_age_days": 4,
+    "required_skills": [
+      "React",
+      "React Native",
+      "Node.js",
+      "MongoDB",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "APIs",
+      "SQL",
+      "data modeling",
+      "Git",
+      "Claude",
+      "Cursor"
+    ],
+    "preferred_skills": [
+      "NoSQL",
+      "Mongoose",
+      "LLMs",
+      "fine-tuning LLMs",
+      "Redux",
+      "Redux Toolkit",
+      "Jest",
+      "Testing Library",
+      "Selenium",
+      "Playwright",
+      "Agile",
+      "AWS",
+      "Azure",
+      "Google Cloud"
+    ],
+    "soft_skills": [
+      "problem solving",
+      "attention to detail",
+      "eagerness to learn",
+      "communication",
+      "collaboration",
+      "ownership",
+      "curiosity"
+    ],
+    "seniority": "intern_coop",
+    "experience_years_min": null,
+    "experience_text": "Hands-on experience or coursework in React, React Native, and the MERN stack. Some exposure to Node.js and building or consuming simple APIs, gained through coursework or personal projects. Some exposure to databases (e.g. MongoDB, SQL, or similar) and basic data modeling concepts. Familiarity with Git-based version control (branching, pull requests) gained through coursework or personal/group projects.",
+    "education": "Enrolled in a Computer Science, Software Engineering, Data Science, or related Co-op program (Term 2+ or graduate level).",
+    "equivalent_experience_accepted": false,
+    "salary": {
+      "min_amount": 23.0,
+      "max_amount": 30.0,
+      "currency": "CAD",
+      "period": "hour",
+      "raw_text": "23 - 30 CAD per hour(Canadian HQ)",
+      "source": "employer"
+    },
+    "responsibilities": [
+      "Develop and maintain components of React Native + MERN stack mobile and web applications",
+      "Design and implement mobile-friendly, touchscreen-compatible UIs optimized for mobile-first performance",
+      "Build backend services with Node.js and manage data via MongoDB",
+      "Collaborate with Product, Clients, and Executive Stakeholders",
+      "Conduct testing, manual QA, and performance optimization",
+      "Follow GitHub workflows and participate in code reviews, standups, and sprint planning",
+      "Diagnose and resolve bugs with support from senior teammates",
+      "Use AI-assisted development tools such as Claude and Cursor"
+    ],
+    "application_instructions": null,
+    "sensitive_info_requested": [],
+    "extraction_notes": "Location/remote conflict: the header tag says 'On-site' while the Details section says 'This position follows a hybrid work model, with an expectation of in-office attendance three days each week' — recorded as hybrid. Employment type: header says 'Full-time' but the role is a student co-op term (Jan–Apr 2027) — recorded as internship_coop. No explicit apply instructions beyond the LinkedIn 'Apply' button ('Responses managed off LinkedIn'). The posting discloses that automated tools, including AI, are used to evaluate applications and that background checks may be conducted for successful candidates; these are disclosures, not requests for sensitive information."
+  },
+  "age": {
+    "posting_age_days": 4,
+    "basis": "relative_to_capture",
+    "posted_date": "2026-12-05",
+    "llm_value": 4,
+    "note": "4 days before capture 2026-12-09 -> posted 2026-12-05; today 2026-12-09"
+  },
+  "source": {
+    "file_name": "missionperform-developer-full-stack-student.pdf",
+    "sha256": "bc0a610b0413a4d367609fc2af7a8b3171efaf5a7a05d9dcf262c2433a48e60a",
+    "pages": 3,
+    "char_count": 6455,
+    "truncated": false,
+    "capture_date": "2026-12-09",
+    "capture_date_source": "pdf_metadata",
+    "emails": [],
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4498835485/"
+    ]
+  },
+  "research": {
+    "status": "ok",
+    "error": null,
+    "researched_at": "2026-12-09T12:45:37.788374",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "queries": [
+      "\"MissionPerform\" Mississauga company",
+      "\"MissionPerform\" reviews OR layoffs OR funding 2026",
+      "\"MissionPerform\" intern OR co-op OR \"software developer\" Glassdoor",
+      "missionperform.com careers software developer",
+      "\"MissionPerform\" \"GRID\" platform news 2026 healthcare pharma",
+      "linkedin.com/jobs/view/4498835485 MissionPerform Developer Full Stack Student",
+      "\"MissionPerform\" Glassdoor reviews Mississauga employees"
+    ],
+    "result": {
+      "company_summary": "MissionPerform is a small, privately held Mississauga, Ontario company founded in 2022 that describes itself as a performance-driven consulting, AI and software firm. Its core business is business consulting and services — building 'performance cultures' for clients, with a stated focus on healthcare and pharmaceutical operations — delivered through consulting, training/leadership development, and its own digital execution platform called The GRID. It is B2B and markets itself as SaaS-enabled. Headcount is roughly 22–23 people according to LinkedIn and third-party trackers (one source lists 11–20), with reported growth of about +10 employees year over year. Official website: missionperform.com. The posting appears to be a direct employer posting: the same role is listed on MissionPerform's own Rippling careers board (ats.rippling.com/missionperform-careers), not a staffing agency.",
+      "industry": "Business Consulting and Services (management consulting, training/leadership development, and operational-execution software for healthcare/pharma and other complex operations)",
+      "size": "Approximately 22–23 employees (LinkedIn shows 23 employees and 'View all 22 employees'; a third-party profile lists 11–20; another tracker reports 22 with +10 yearly growth)",
+      "headquarters": "Mississauga, Ontario, Canada",
+      "website": "https://missionperform.com",
+      "recent_news": [
+        {
+          "headline": "MissionPerform & Piramal operational excellence showcase published",
+          "date": "2026-01-28",
+          "summary": "MissionPerform posted a video titled 'MissionPerform Inc. Pods Project Execution - Piramal Showcase,' describing itself as a performance partner for the healthcare and pharmaceutical industry and emphasizing building technology 'with beautiful interfaces.' This is the most recent dated item found and suggests active client work in pharma.",
+          "url": "https://www.youtube.com/watch?v=ZT0R5cLwRpU"
+        },
+        {
+          "headline": "Company highlighted a full-stack developer hire on LinkedIn",
+          "date": "2025-07-14",
+          "summary": "A LinkedIn 'Golden Moments' post announced that Brad Wong, a full-stack developer, joined MissionPerform — a signal that the engineering function is being built out and that developers are being hired into visible roles.",
+          "url": "https://ca.linkedin.com/company/missionperform"
+        },
+        {
+          "headline": "Multiple full-stack openings listed concurrently",
+          "date": null,
+          "summary": "A job aggregator lists 17 active MissionPerform openings, including several 'Developer (Full Stack), Senior' roles, a 'Senior Full-Stack Architect — Hybrid (MERN)' and a Customer Success Manager — indicating a current build-out of the MERN/React Native engineering team rather than a freeze.",
+          "url": "https://bebee.com/ca/companies/missionperform"
+        }
+      ],
+      "culture_signals": [
+        {
+          "signal": "No employee reviews found",
+          "sentiment": "negative",
+          "source_url": null
+        },
+        {
+          "signal": "The student posting itself promises production code rather than a 'simulated intern project,' direct mentorship from an Engineering Manager, and code review by executive leadership; the company describes its consultants, engineers and execs as working directly alongside client teams.",
+          "sentiment": "positive",
+          "source_url": "https://ats.rippling.com/missionperform-careers/jobs/cae411fe-58c2-4ec0-8ff6-c58412223b01"
+        },
+        {
+          "signal": "Company self-description emphasizes 'Performance through People,' winning cultures, and investing in digital innovation to improve patient outcomes; CTO is Ivan Gudov.",
+          "sentiment": "positive",
+          "source_url": "https://www.linkedin.com/company/missionperform"
+        }
+      ],
+      "applicant_insights": [
+        "This is a direct employer posting, not a staffing agency: the identical role is on MissionPerform's own Rippling ATS careers board, and the company's careers page points applicants to its own job board.",
+        "The role is a January–April 2027 term (per the Rippling listing), hybrid in Mississauga with in-office expectations — a comparable intermediate MERN role at the company states three days per week in office.",
+        "Tech stack is explicit and consistent across postings: React Native, MERN (MongoDB, Express, React, Node.js), GitHub workflows, manual QA and performance optimization. Expect a small team where you touch both mobile and web.",
+        "For compensation context (not the student role): an Intermediate Full Stack Developer (MERN) posting lists $60,000–$110,000 CAD annually, with the top of the range reserved for exceptional candidates.",
+        "No information was found on the intern interview process, return-offer rates, or engineering blog posts — the company is small and has little public footprint beyond LinkedIn and its own site.",
+        "Caution: searches for 'MissionPerform' layoffs/funding returned results about unrelated companies (Mission Foods, Mission Produce, Qualcomm). No layoff, funding, or acquisition news about MissionPerform itself was found — absence of news, not confirmation of stability."
+      ],
+      "concerns": [
+        "Very small company (~22 employees) with a limited public track record; founded only in 2022, so processes and job stability are less proven than at an established employer.",
+        "Zero employee reviews found on Glassdoor or Indeed, so culture and management quality cannot be independently verified.",
+        "The company is primarily a consulting/training firm that is building software (The GRID) — engineering may be a supporting function rather than the core business, which affects the type of projects and mentorship available.",
+        "No recent funding, revenue, or layoff information is publicly available, so financial health is unknown."
+      ],
+      "sources": [
+        "https://tavily.com/knowledge/company/cCv5yrELgwuM",
+        "https://www.linkedin.com/company/missionperform",
+        "https://ca.linkedin.com/company/missionperform",
+        "https://www.missionperform.com/about",
+        "https://prospeo.io/c/missionperform-email-format",
+        "https://missionperform.com/careers",
+        "https://missionperform.com",
+        "https://missionperform.com/technology",
+        "https://missionperform.com/technology.html",
+        "https://missionperform.com/industries",
+        "https://www.youtube.com/watch?v=ZT0R5cLwRpU",
+        "https://ats.rippling.com/missionperform-careers/jobs/cae411fe-58c2-4ec0-8ff6-c58412223b01",
+        "https://bebee.com/ca/jobs/intermediate-full-stack-developer-mern-missionperform-mississauga-ontario--t7xk-810528804",
+        "https://bebee.com/ca/companies/missionperform"
+      ],
+      "confidence": "medium"
+    }
+  }
+}

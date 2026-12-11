@@ -1,0 +1,696 @@
+{
+  "generated_at": "2026-12-09T13:12:01.657993",
+  "posting": {
+    "slug": "full-stack-developer-co-op-tetra-tech",
+    "extracted_at": "2026-12-09T13:09:47.061983",
+    "today_used": "2026-12-09",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "posting": {
+      "title": "Full-Stack Developer (Co-op)",
+      "company": "Tetra Tech",
+      "location": "Pickering, ON",
+      "remote_status": "onsite",
+      "employment_type": "internship_coop",
+      "term": "4 months, 6 months or 1 year (flexibility in duration)",
+      "posting_date_evidence": "Reposted 2 weeks ago",
+      "posting_date_kind": "relative",
+      "posted_date": null,
+      "posting_age_days": 14,
+      "required_skills": [
+        "C#",
+        "ASP.NET Core",
+        "React",
+        "REST APIs",
+        "SQL Server",
+        "Excel",
+        "Visual Basic",
+        "LLMs",
+        "state management"
+      ],
+      "preferred_skills": [
+        "OpenAI API",
+        "Machine Learning"
+      ],
+      "soft_skills": [
+        "teamwork"
+      ],
+      "seniority": "intern_coop",
+      "experience_years_min": 1.0,
+      "experience_text": "At least 1 year of experience (through coursework, personal projects, internships, or co-op terms) with modern full-stack development",
+      "education": "2nd year to 4th year student in Computer Science, Software Engineering, or a related field from a recognized college or university",
+      "equivalent_experience_accepted": false,
+      "salary": {
+        "min_amount": 20.0,
+        "max_amount": 25.0,
+        "currency": null,
+        "period": "hour",
+        "raw_text": "The expected annual compensation range for this position is $20 per hour to $25 per hour.",
+        "source": "employer"
+      },
+      "responsibilities": [
+        "Develop maintainable backend logic using C# and ASP.NET Core",
+        "Build APIs, business logic, and services supporting front-end applications and AI-powered features",
+        "Build modern, responsive interfaces using React",
+        "Use component-based UI design and state management",
+        "Implement OpenAI API and similar AI services for NLP, automation and data insights",
+        "Design backend workflows that leverage AI models",
+        "Develop and consume RESTful APIs between distributed services and client apps",
+        "Design and document endpoints for scalable, data-driven systems",
+        "Contribute to secure, modular, maintainable system design",
+        "Work with Microsoft SQL Server to query and update structured data",
+        "Track and monitor data in large Excel spreadsheets using macros, Visual Basic and advanced formulas"
+      ],
+      "application_instructions": "To apply, please submit your resume and cover letter on the Careers portion of our website at www.tetratech.com/careers .",
+      "sensitive_info_requested": [
+        "A copy of a valid work permit may be required."
+      ],
+      "extraction_notes": "Location is listed as 'Pickering, ON' in the header but the body says 'our Pickering/Mississauga, ON office'. Salary is labelled an 'annual compensation range' yet quoted as hourly rates; currency is not stated (CAD assumed from the Canadian location but left null). C#/ASP.NET and React are described as 'preferred' in the Qualifications section but are core duties in the Responsibilities, so they are listed as required. The posting states that no AI systems are used to screen applicants; this is a company statement, not an instruction to the extractor. Background checks are mentioned as a condition of employment, not as an application-time request."
+    },
+    "age": {
+      "posting_age_days": 14,
+      "basis": "relative_to_capture",
+      "posted_date": "2026-11-25",
+      "llm_value": 14,
+      "note": "14 days before capture 2026-12-09 -> posted 2026-11-25; today 2026-12-09"
+    },
+    "source": {
+      "file_name": "tetra-tech-full-stack-developer-coop.pdf",
+      "sha256": "9e0fe7e496382959cdf6fac619c61955ca42a0b11a64916b583561a0d6b9a395",
+      "pages": 3,
+      "char_count": 6860,
+      "truncated": false,
+      "capture_date": "2026-12-09",
+      "capture_date_source": "pdf_metadata",
+      "emails": [],
+      "urls": [
+        "https://www.linkedin.com/jobs/view/4490379119/",
+        "https://www.tetratech.com/careers",
+        "www.tetratech.com/careers"
+      ]
+    },
+    "research": {
+      "status": "ok",
+      "error": null,
+      "researched_at": "2026-12-09T13:09:47.139822",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "queries": [
+        "\"Tetra Tech\" company profile headquarters employees engineering consulting",
+        "\"Tetra Tech\" news 2026 layoffs OR acquisition OR earnings",
+        "\"Tetra Tech\" co-op OR intern reviews Glassdoor",
+        "\"Tetra Tech\" Pickering Ontario office",
+        "\"Tetra Tech\" Canada employee reviews Indeed Pickering culture"
+      ],
+      "result": {
+        "company_summary": "Tetra Tech is a large, publicly traded consulting and engineering services firm — not a staffing agency. The Pickering, ON office is a real Tetra Tech Canada location. For a software co-op, the main uncertainty is the software team itself: Tetra Tech is an engineering consultancy, and no software-team-specific culture or co-op review data was found.",
+        "industry": "Professional services — consulting, engineering, program management, and construction, focused on water, environment, energy, and sustainable infrastructure",
+        "size": "Approximately 28,000 employees (October 2024)",
+        "headquarters": "Pasadena, California, U.S.",
+        "website": null,
+        "recent_news": [
+          {
+            "headline": "Federal revenue declines after USAID cancellations; pivot to digital advisory",
+            "date": "2026",
+            "summary": "A 36% federal revenue decline followed USAID program cancellations. Management is pivoting toward higher-margin digital advisory and federal cybersecurity work. Goodwill is reported at $2.2B, exceeding stockholders' equity of $1.86B.",
+            "url": "http://www.panabee.com/news/tetra-tech-earnings-q1-2026-report"
+          },
+          {
+            "headline": "Acquired Halvik Corp",
+            "date": "January 2026",
+            "summary": "The acquisition added about 600 specialists in data analytics and cybersecurity, intended to capture higher-value defense and civilian agency spending.",
+            "url": "https://www.panabee.com/news/tetra-tech-earnings-q4-2025-report"
+          },
+          {
+            "headline": "Announced acquisition of pitt&sherry",
+            "date": "2026",
+            "summary": "Tetra Tech announced the acquisition of Australian engineering and environmental services firm pitt&sherry to expand water, environment, and sustainable infrastructure capabilities and its Australia presence.",
+            "url": "https://intellectia.ai/news/etf/tetra-tech-ttek-q2-2026-earnings-transcript"
+          },
+          {
+            "headline": "Q4 FY2026 earnings",
+            "date": "November 11, 2026",
+            "summary": "EPS of $0.49 beat estimates by $0.01, but revenue of $1.15297B missed estimates by about $20.71M. The stock rose 9.6% after market close.",
+            "url": "https://www.quiverquant.com/news/TETRA+TECH+%28%24TTEK%29+Releases+Q4+2026+Earnings%2C+Stock+Rises"
+          },
+          {
+            "headline": "Fiscal Q3 2026 adjusted earnings and revenue fell; guidance raised",
+            "date": "July 29, 2026",
+            "summary": "Tetra Tech reported lower fiscal Q3 adjusted earnings and revenue, while increasing earnings guidance for fiscal year 2026.",
+            "url": "https://www.marketscreener.com/quote/stock/TETRA-TECH-INC-11172/news/Tetra-Tech-Completes-Acquisition-of-Global-Professional-Services-Firm-RPS-Group-42800709"
+          }
+        ],
+        "culture_signals": [
+          {
+            "signal": "Glassdoor company-wide rating",
+            "sentiment": "mixed",
+            "source_url": "https://www.glassdoor.co.uk/Overview/Working-at-Tetra-Tech-EI_IE1775.11,21.htm"
+          },
+          {
+            "signal": "Indeed company-wide rating",
+            "sentiment": "mixed",
+            "source_url": "https://www.indeed.com/cmp/Tetra-Tech/reviews"
+          },
+          {
+            "signal": "Pickering office employee reviews on Indeed",
+            "sentiment": "mixed",
+            "source_url": "https://ca.indeed.com/cmp/Tetra-Tech/reviews?ftopic=paybenefits"
+          }
+        ],
+        "applicant_insights": [
+          "The posting appears to be a direct employer listing on Glassdoor and references Tetra Tech's careers site; Tetra Tech is a public engineering/consulting firm, not a staffing agency.",
+          "The Pickering address matches Tetra Tech Canada Inc. at 1055 Squires Beach Road, Pickering, ON L1W 4A6, Canada.",
+          "Expected compensation is listed as $23–$25/hour on a Glassdoor Tetra Tech co-op listing/search result.",
+          "Requirements include: recent graduate or 4th-year Computer Science/Software Engineering student; at least 1 year of full-stack experience through coursework, personal projects, internships, or co-op terms; familiarity with LLMs and APIs, with OpenAI API experience considered an asset.",
+          "Interview data on Glassdoor shows 289 interviews, difficulty rated 2.6/5, 64% positive interview experience, and 68% of candidates getting the interview by applying online.",
+          "No Tetra Tech engineering blog, software-team culture content, or co-op-specific reviews surfaced in these searches."
+        ],
+        "concerns": [
+          "Tetra Tech is an engineering consultancy, so a developer co-op may sit in a small internal/innovation team rather than a product organization.",
+          "Glassdoor and Indeed review data is company-wide and mostly non-technical, so it may not reflect the software team's day-to-day experience.",
+          "The Pickering office has a low Indeed location rating (2.7/5), the lowest among the Canadian offices listed, though this is a small-sample location score and skews toward engineering/field roles.",
+          "The company is navigating federal revenue pressure from USAID-related cancellations alongside acquisition spending; these are medium-term business risks, not necessarily immediate risks to a co-op term."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tetra_Tech",
+          "https://akta.pro/company-profiles/0000pyj/tetra-tech",
+          "https://complianceregistry.net/tetra-tech",
+          "https://www.panabee.com/news/tetra-tech-earnings-q4-2025-report",
+          "http://www.panabee.com/news/tetra-tech-earnings-q1-2026-report",
+          "https://intellectia.ai/news/etf/tetra-tech-ttek-q2-2026-earnings-transcript",
+          "https://www.quiverquant.com/news/TETRA+TECH+%28%24TTEK%29+Releases+Q4+2026+Earnings%2C+Stock+Rises",
+          "https://www.marketscreener.com/quote/stock/TETRA-TECH-INC-11172/news/Tetra-Tech-Completes-Acquisition-of-Global-Professional-Services-Firm-RPS-Group-42800709",
+          "https://www.glassdoor.com/job-listing/full-stack-developer-co-op-tetra-tech-JV_IC2285517_KO0,26_KE27,37.htm?jl=1009932962280",
+          "https://www.glassdoor.co.uk/Overview/Working-at-Tetra-Tech-EI_IE1775.11,21.htm",
+          "https://www.glassdoor.com/Job/tech-co-op-jobs-SRCH_IC2281069_KO0,10.htm",
+          "https://www.glassdoor.com.au/Interview/Tetra-Tech-Interview-Questions-E1775.htm",
+          "https://graphiq.ai/dossier/tetra-tech",
+          "https://www.ccib.ca/main/member/tetra-tech-canada-inc",
+          "https://members.apboardoftrade.com/member-directory/Details/tetra-tech-3825106",
+          "https://ca.indeed.com/cmp/Tetra-Tech/locations",
+          "https://ca.indeed.com/cmp/Tetra-Tech/reviews?start=60",
+          "https://ca.indeed.com/cmp/Tetra-Tech/reviews?ftopic=paybenefits",
+          "https://ca.indeed.com/cmp/Tetra-Tech/reviews",
+          "https://www.indeed.com/cmp/Tetra-Tech/reviews"
+        ],
+        "confidence": "medium"
+      }
+    }
+  },
+  "legitimacy": {
+    "assessment": {
+      "verdict": "green",
+      "confidence": "high",
+      "summary": "This job posting is from Tetra Tech, a legitimate and long-established global engineering and consulting firm. The position was verified on Tetra Tech's official applicant tracking system, has market-aligned compensation, and requires no sensitive upfront personal information or payments.",
+      "signals": [
+        {
+          "type": "green",
+          "severity": "minor",
+          "category": "domain_age",
+          "finding": "Tetra Tech's official domain tetratech.com has been registered for over 31 years.",
+          "evidence": "tetratech.com: registered 1995-04-15 (31.7 years ago, 11561 days), expires 2032-04-16",
+          "source": "whois",
+          "source_url": null
+        },
+        {
+          "type": "green",
+          "severity": "minor",
+          "category": "careers_page",
+          "finding": "The co-op posting was verified directly on Tetra Tech's official SelectMinds applicant tracking system.",
+          "evidence": "Full-Stack Developer (Co-op) - Tetra Tech Careers - https://tetratech.referrals.selectminds.com/jobs/full-stack-developer-co-op-58012",
+          "source": "web_search",
+          "source_url": "https://tetratech.referrals.selectminds.com/jobs/full-stack-developer-co-op-58012"
+        },
+        {
+          "type": "green",
+          "severity": "minor",
+          "category": "web_presence",
+          "finding": "Tetra Tech is a major publicly traded international consulting firm with verifiable office locations in Ontario.",
+          "evidence": "Tetra Tech combines the resources of a global, multibillion-dollar company with local, client-focused delivery in more than 500 locations around the world.",
+          "source": "posting_text",
+          "source_url": null
+        },
+        {
+          "type": "green",
+          "severity": "minor",
+          "category": "salary_vs_market",
+          "finding": "The compensation range of $20 to $25 per hour is reasonable and consistent with co-op developer market standards.",
+          "evidence": "The expected annual compensation range for this position is $20 per hour to $25 per hour.",
+          "source": "posting_text",
+          "source_url": null
+        },
+        {
+          "type": "green",
+          "severity": "minor",
+          "category": "pii_request",
+          "finding": "No sensitive personal details or fees are requested with the initial application.",
+          "evidence": "If you are considered for the position, clearance on all applicable background checks (which may include criminal, identity, educational and security) and professional reference checks are required.",
+          "source": "posting_text",
+          "source_url": null
+        }
+      ],
+      "checks_not_completed": [],
+      "recommendation": "This posting is safe to apply for. Students should proceed by submitting their application through Tetra Tech's official company careers portal.",
+      "safe_next_steps": [
+        "Apply directly on the official Tetra Tech job portal at www.tetratech.com/careers or tetratech.referrals.selectminds.com.",
+        "Ensure any follow-up emails originate from an official domain ending in @tetratech.com.",
+        "Do not provide sensitive documentation such as a Social Insurance Number (SIN) or banking details until a formal offer of employment is accepted."
+      ]
+    },
+    "final_verdict": "red",
+    "rule_escalations": [
+      "green -> red: the posting asks for sensitive information or payment up front: A copy of a valid work permit may be required."
+    ],
+    "prechecks": [],
+    "domains": [
+      {
+        "domain": "linkedin.com",
+        "label": "job_board_or_ats",
+        "seen_in": "posting URL"
+      },
+      {
+        "domain": "tetratech.com",
+        "label": "company",
+        "seen_in": "posting URL"
+      }
+    ],
+    "salary_check": "Posting pays 20.00-25.00/hour; no market pay data in a matching currency.",
+    "tool_calls": [
+      {
+        "name": "whois_lookup",
+        "arguments": {
+          "domain": "tetratech.com"
+        },
+        "summary": "tetratech.com: registered 1995-04-15 (31.7 yrs)"
+      },
+      {
+        "name": "web_search",
+        "arguments": {
+          "query": "Full-Stack Developer Co-op Pickering",
+          "site": "tetratech.com"
+        },
+        "summary": "5 results (tetratech.com, tetratech.com, tetratech.com)"
+      },
+      {
+        "name": "web_search",
+        "arguments": {
+          "query": "\"Tetra Tech\" scam OR fraud job offer",
+          "site": null
+        },
+        "summary": "5 results (tetratech.com, tetratech.com, glumac.com)"
+      },
+      {
+        "name": "web_search",
+        "arguments": {
+          "query": "Tetra Tech careers Full-Stack Developer Co-op Canada",
+          "site": null
+        },
+        "summary": "5 results (ca.linkedin.com, tetratech.referrals.selectminds.com, tetratech.referrals.selectminds.com)"
+      }
+    ],
+    "error": null
+  },
+  "fit": {
+    "score": 65,
+    "band": "good",
+    "band_message": "Good fit: apply, and lead with the strengths below.",
+    "rows": [
+      {
+        "requirement": {
+          "id": "R1",
+          "kind": "required_skill",
+          "text": "C#",
+          "weight": 1.0
+        },
+        "status": "partial",
+        "resume_evidence": "Skills section: Java, C, C++",
+        "note": "Highlight strong foundational OOP experience in Java and C++ as transferable concepts for learning C#.",
+        "earned": 0.5,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R2",
+          "kind": "required_skill",
+          "text": "ASP.NET Core",
+          "weight": 1.0
+        },
+        "status": "partial",
+        "resume_evidence": "Skills section: Node.js, Express, Next.js",
+        "note": "Frame backend experience building REST APIs in Express and Node.js as transferable web framework knowledge.",
+        "earned": 0.5,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R3",
+          "kind": "required_skill",
+          "text": "React",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Skills section; Project: Deepfake Detection App",
+        "note": "Emphasize hands-on experience building complex 9-screen user interfaces and custom component libraries in React.",
+        "earned": 1.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R4",
+          "kind": "required_skill",
+          "text": "REST APIs",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: REST/JSON; Project: Book Search App",
+        "note": "Detail experience building Express user APIs and integrating external third-party endpoints.",
+        "earned": 1.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R5",
+          "kind": "required_skill",
+          "text": "SQL Server",
+          "weight": 1.0
+        },
+        "status": "partial",
+        "resume_evidence": "Skills section: PostgreSQL, MySQL",
+        "note": "Demonstrate relational database proficiency in PostgreSQL and MySQL to quickly adapt to SQL Server.",
+        "earned": 0.5,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R6",
+          "kind": "required_skill",
+          "text": "Excel",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Skills section; Senior Engineer at Charoen Pokphand Foods",
+        "note": "Showcase professional experience using Excel for executive reporting and operational tracking.",
+        "earned": 1.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R7",
+          "kind": "required_skill",
+          "text": "Visual Basic",
+          "weight": 1.0
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Highlight quick adaptability across programming languages to address the gap in Visual Basic.",
+        "earned": 0.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R8",
+          "kind": "required_skill",
+          "text": "LLMs",
+          "weight": 1.0
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Emphasize general exposure to AI and machine learning projects to offset the lack of direct LLM experience.",
+        "earned": 0.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R9",
+          "kind": "required_skill",
+          "text": "state management",
+          "weight": 1.0
+        },
+        "status": "partial",
+        "resume_evidence": "Project: Deepfake Detection App",
+        "note": "Explain the component architecture and frontend state handling techniques used across the 9-screen React project.",
+        "earned": 0.5,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "P1",
+          "kind": "preferred_skill",
+          "text": "OpenAI API",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Leverage general REST API integration experience to show readiness for consuming the OpenAI API.",
+        "earned": 0.0,
+        "possible": 0.5
+      },
+      {
+        "requirement": {
+          "id": "P2",
+          "kind": "preferred_skill",
+          "text": "Machine Learning",
+          "weight": 0.5
+        },
+        "status": "met",
+        "resume_evidence": "Projects: Deepfake Detection App, Data Visualization Dashboard (YOLO)",
+        "note": "Highlight practical project work with machine learning pipelines, object detection models, and AI output presentation.",
+        "earned": 0.5,
+        "possible": 0.5
+      },
+      {
+        "requirement": {
+          "id": "E1",
+          "kind": "experience",
+          "text": "At least 1 year of experience (through coursework, personal projects, internships, or co-op terms) with modern full-stack development",
+          "weight": 2.0
+        },
+        "status": "met",
+        "resume_evidence": "Computer Programming and Analysis student at Seneca Polytechnic; multiple full-stack projects using React, Node.js, Express, PostgreSQL, and MongoDB",
+        "note": "Present the capstone app and personal full-stack project portfolio as solid proof of modern web development experience.",
+        "earned": 2.0,
+        "possible": 2.0
+      },
+      {
+        "requirement": {
+          "id": "D1",
+          "kind": "education",
+          "text": "2nd year to 4th year student in Computer Science, Software Engineering, or a related field from a recognized college or university",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Computer Programming and Analysis (Advanced Diploma) student at Seneca Polytechnic (in progress, GPA 3.9)",
+        "note": "Highlight current enrolment in a relevant polytechnic software development diploma alongside a completed engineering degree.",
+        "earned": 1.0,
+        "possible": 1.0
+      }
+    ],
+    "breakdown": {
+      "required_skill": {
+        "met": 3.0,
+        "partial": 4.0,
+        "missing": 2.0,
+        "unassessed": 0.0,
+        "earned": 5.0,
+        "possible": 9.0
+      },
+      "preferred_skill": {
+        "met": 1.0,
+        "partial": 0.0,
+        "missing": 1.0,
+        "unassessed": 0.0,
+        "earned": 0.5,
+        "possible": 1.0
+      },
+      "experience": {
+        "met": 1.0,
+        "partial": 0.0,
+        "missing": 0.0,
+        "unassessed": 0.0,
+        "earned": 2.0,
+        "possible": 2.0
+      },
+      "education": {
+        "met": 1.0,
+        "partial": 0.0,
+        "missing": 0.0,
+        "unassessed": 0.0,
+        "earned": 1.0,
+        "possible": 1.0
+      }
+    },
+    "transferable_strengths": [
+      "Over two years of prior professional engineering leadership and cross-functional executive communication at Charoen Pokphand Foods.",
+      "End-to-end UI/UX design capabilities in Figma, including design systems and shared component libraries with design tokens.",
+      "Familiarity with software quality practices including automated Cypress testing, GitHub Actions CI/CD, and Git version control."
+    ],
+    "summary": "The candidate offers strong modern full-stack competencies in React, Node.js, REST APIs, and relational databases, complemented by rich professional leadership experience. While missing specific Microsoft ecosystem tooling like C#, ASP.NET Core, Visual Basic, and SQL Server, their foundational programming skills in Java, C++, and SQL make these gaps manageable. Overall, their diploma studies, portfolio, and engineering background make them a well-rounded candidate for a co-op developer role."
+  },
+  "advice": {
+    "fit_narrative": "WARNING: This posting has been flagged for potential verification issues; ensure you confirm and apply for this role solely through Tetra Tech's official corporate careers website at www.tetratech.com/careers, and never provide payment or sensitive personal documents. Good fit: apply, and lead with the strengths below. Your strong background in React component architecture, REST API design, and data-driven project delivery provides a solid baseline for Tetra Tech's full-stack applications. While your backend experience centers on Node.js and Express rather than C# and ASP.NET Core, your strong foundation in object-oriented programming (Java, C++) and relational databases (PostgreSQL, MySQL) makes you well-equipped to quickly adapt to Microsoft ecosystem tools. Emphasize your machine learning capstone experience, custom React UI work, and prior senior engineering track record in data tracking and project delivery.",
+    "resume_adaptation": [
+      {
+        "section": "skills",
+        "change": "Reorder the Skills section to place React, REST APIs, SQL, and OOP languages (Java, C++) prominently at the top.",
+        "reason": "The posting emphasizes React frontend state management, REST API integration, and structured database handling.",
+        "example_wording": "Languages & Frameworks: React, TypeScript, JavaScript, Node.js, Express, Java, C++, Python, SQL (PostgreSQL, MySQL), REST/JSON"
+      },
+      {
+        "section": "projects",
+        "change": "Highlight state management, component library design, and AI model presentation in the Deepfake Detection App project bullet points.",
+        "reason": "The role requires component-based UI design, React state management, and building user interfaces that connect to AI services.",
+        "example_wording": "Built a 9-screen React and TypeScript frontend incorporating modular state management and custom UI components (score dial, verdict badges, toasts) to display AI detection outputs."
+      },
+      {
+        "section": "experience",
+        "change": "Emphasize Excel data tracking, project metrics, and reporting workflows in your Senior Engineer role at Charoen Pokphand Foods.",
+        "reason": "Tetra Tech explicitly seeks candidates who can track and monitor data in large Excel spreadsheets using advanced formulas and reporting tools.",
+        "example_wording": "Tracked project data, budgets, and operational performance using advanced Excel formulas and custom reporting models for executive presentation."
+      },
+      {
+        "section": "projects",
+        "change": "Frame the Receipt Management Web App REST API design and database querying to demonstrate backend scalability.",
+        "reason": "The job description emphasizes building maintainable backend logic, developing RESTful APIs, and querying structured databases.",
+        "example_wording": "Designed and implemented RESTful API endpoints in Express with PostgreSQL database querying to support multi-tier user role access and automated data exports."
+      },
+      {
+        "section": "projects",
+        "change": "Highlight machine learning integration and data visualization work in the Data Visualization Dashboard project.",
+        "reason": "The posting prefers Machine Learning exposure and calls for data-driven system insights.",
+        "example_wording": "Integrated SCADA process data and YOLO object detection models into visual dashboards to provide actionable operational insights."
+      }
+    ],
+    "cover_letter": {
+      "opening_hook": "As a Computer Programming and Analysis student at Seneca Polytechnic with a background in engineering project leadership, I am excited to apply for the Full-Stack Developer Co-op position at Tetra Tech in Pickering, supporting your digital advisory and technical consulting services.",
+      "emphasize": [
+        {
+          "point": "React frontend development and modular UI state management",
+          "supporting_evidence": "Built a 9-screen React and TypeScript web app with custom design tokens and modular UI components for AI image analysis."
+        },
+        {
+          "point": "RESTful API creation and structured relational database handling",
+          "supporting_evidence": "Engineered Express backend APIs and managed structured relational databases (PostgreSQL, MySQL) for multi-user web applications."
+        },
+        {
+          "point": "Data tracking and advanced Excel reporting for technical projects",
+          "supporting_evidence": "Managed operational data, schedules, and executive reporting using Excel while serving as a Senior Engineer at Charoen Pokphand Foods."
+        },
+        {
+          "point": "Machine learning integration and data visualization",
+          "supporting_evidence": "Developed visual analytics dashboards integrating YOLO ML models and SCADA data pipelines for non-technical stakeholders."
+        }
+      ],
+      "address_gaps": [
+        {
+          "gap": "Lack of direct C# and ASP.NET Core experience on resume",
+          "framing": "While my primary backend development has been in Node.js and Express, my strong foundation in object-oriented programming through Java and C++ enables me to rapidly pick up C# and ASP.NET Core framework patterns."
+        },
+        {
+          "gap": "Direct experience with Visual Basic macros and Microsoft SQL Server",
+          "framing": "Having extensive hands-on experience with SQL databases (PostgreSQL/MySQL) and advanced Excel data modeling, I am confident in quickly mastering T-SQL dialects and VBA macros to support your data workflows."
+        }
+      ],
+      "company_angles": [
+        {
+          "angle": "Tetra Tech's strategic pivot toward expanded digital advisory services and high-margin technology consulting solutions.",
+          "source": "http://www.panabee.com/news/tetra-tech-earnings-q1-2026-report"
+        },
+        {
+          "angle": "Tetra Tech's multidisciplinary engineering and sustainable infrastructure work operating out of the Pickering office location.",
+          "source": "https://ca.indeed.com/cmp/Tetra-Tech/locations"
+        }
+      ],
+      "tone_notes": "Maintain a professional, engineering-grounded tone that highlights analytical problem-solving, software quality, and rapid technical adaptation. Keep the letter concise and focused on practical impact."
+    },
+    "interview_prep": {
+      "likely_questions": [
+        {
+          "question": "How do you manage component state and modular UI architecture in React?",
+          "type": "technical",
+          "why_likely": "The posting explicitly requires React, component-based UI design, and state management.",
+          "answer_strategy": "Discuss your experience building the 9-screen Deepfake Detection App frontend, explaining how you structured reusable components with TypeScript and managed state across user flows."
+        },
+        {
+          "question": "How would you approach transitioning your backend development skills from Express/Node.js to C# and ASP.NET Core?",
+          "type": "technical",
+          "why_likely": "C# and ASP.NET Core are primary backend requirements, while your resume lists Express and Java.",
+          "answer_strategy": "Emphasize your strong understanding of core REST API concepts, HTTP methods, and object-oriented paradigms in Java/C++, highlighting how backend architectural principles carry over directly to ASP.NET Core."
+        },
+        {
+          "question": "Can you explain how you design and document RESTful APIs for data-driven systems?",
+          "type": "technical",
+          "why_likely": "Developing, consuming, and documenting RESTful APIs between client applications and distributed services is a core job responsibility.",
+          "answer_strategy": "Reference your Receipt Management and Book Search projects, detailing how you defined API endpoints, handled authentication (JWT), and structured JSON responses."
+        },
+        {
+          "question": "How do you integrate machine learning outputs or AI APIs into a web user interface?",
+          "type": "technical",
+          "why_likely": "The posting highlights building AI-powered features and integrating OpenAI/LLM services for data insights.",
+          "answer_strategy": "Walk through your capstone Deepfake Detection project, explaining how you abstracted the AI detection interface so frontend UI screens seamlessly present confidence scores and verdicts."
+        },
+        {
+          "question": "How have you used Excel and structured data to support engineering or business decisions?",
+          "type": "behavioral",
+          "why_likely": "Tracking data in large spreadsheets using advanced formulas and macros is listed as a key task.",
+          "answer_strategy": "Share your experience as a Senior Engineer at Charoen Pokphand Foods, where you organized project metrics and prepared executive reports in Excel."
+        },
+        {
+          "question": "Describe a time you collaborated in a cross-functional team to deliver a technical solution.",
+          "type": "behavioral",
+          "why_likely": "Teamwork and cross-functional collaboration are emphasized soft skills in engineering consulting environments.",
+          "answer_strategy": "Detail your role as the technical bridge between engineering and business administration teams at Charoen Pokphand Foods, or your collaboration on the 5-person capstone team."
+        }
+      ],
+      "brush_up": [
+        {
+          "skill": "C# and ASP.NET Core syntax basics",
+          "why": "The job description requires C# and ASP.NET Core for maintainable backend logic.",
+          "quick_prep": "Review Microsoft Learn's 'Create a web API with ASP.NET Core' tutorial to understand controller structures and dependency injection."
+        },
+        {
+          "skill": "T-SQL / SQL Server specifics",
+          "why": "Microsoft SQL Server is specified for querying and updating structured data.",
+          "quick_prep": "Brush up on T-SQL dialect differences from PostgreSQL/MySQL, focusing on JOIN syntax, stored procedures, and indexing."
+        },
+        {
+          "skill": "OpenAI API integration patterns",
+          "why": "Implementing OpenAI API and LLM workflows is listed under responsibilities and preferred skills.",
+          "quick_prep": "Explore the OpenAI Node.js/C# SDK documentation to understand prompt payloads, streaming responses, and function calling."
+        },
+        {
+          "skill": "Excel VBA / Macros",
+          "why": "Monitoring data in large Excel spreadsheets using macros and Visual Basic is explicitly mentioned in responsibilities.",
+          "quick_prep": "Review basic Excel VBA script structures for automating data cleaning and table updating."
+        }
+      ],
+      "company_research_todo": [
+        "Research Tetra Tech's primary engineering focus areas in Ontario, such as environmental consulting and water infrastructure.",
+        "Review recent press releases on Tetra Tech's expansion in digital advisory and technical services.",
+        "Confirm the exact office location and division details for Tetra Tech Canada Inc. in Pickering/Mississauga."
+      ],
+      "talking_points": [
+        {
+          "their_need": "Build modern, responsive interfaces using React with component-based UI design and state management.",
+          "your_experience": "Designed and implemented 9 screens and a shared component library with design tokens for the Deepfake Detection App capstone."
+        },
+        {
+          "their_need": "Develop maintainable backend logic and RESTful APIs connecting services and client apps.",
+          "your_experience": "Built Express backend APIs with authentication and structured relational database models for multi-role web applications."
+        },
+        {
+          "their_need": "Track and monitor data in large Excel spreadsheets and report insights.",
+          "your_experience": "Managed complex project schedules, vendor budgets, and executive reporting using Excel over 2.5 years as a Senior Engineer."
+        },
+        {
+          "their_need": "Design backend workflows and interfaces that leverage AI models and LLM services.",
+          "your_experience": "Integrated YOLO machine learning outputs into live data dashboards and abstracted AI detection services in React applications."
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "cost_usd": 0.072331,
+  "models": {
+    "extract": "deepseek/deepseek-v4.1-flash-1017",
+    "agents": "deepseek/deepseek-v4.1-flash-1017",
+    "synthesis": "google/gemini-3.6-flash"
+  }
+}
