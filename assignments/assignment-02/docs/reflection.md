@@ -72,7 +72,7 @@ Real costs from `data/run-log.jsonl`:
 | Phase 2 | $0.035, then $0.027 and $0.069 on two re-runs (the resume parse was reused; the last one paid twice for a cut-off Gemini call) |
 | Phase 3, per posting | $0.051 to $0.072 (10 to 12 requests, 5 to 9 searches, 1 WHOIS) |
 
-The whole assignment, including tests, cost about $0.64. Each phase also has a cost ceiling in code: $1.00 for Phase 1, $0.30 for Phases 2 and 3, adjustable with `--max-cost`.
+Development and tests cost about $0.64. Recording the demo video added $0.149 (Phase 1 with one new posting $0.042, Phase 2 $0.041, Phase 3 $0.065), so the whole assignment cost about $0.79. Each phase also has a cost ceiling in code: $1.00 for Phase 1, $0.30 for Phases 2 and 3, adjustable with `--max-cost`.
 
 ## Coding agent process for Phase 3
 
@@ -101,7 +101,7 @@ The whole assignment, including tests, cost about $0.64. Each phase also has a c
 **What I had to fix by hand or redirect.** I did not edit the code by hand. My corrections were about direction and review, and they mattered more than any single line of code:
 - **Inputs.** The agent's first shortlist came from a LinkedIn search and included Summer 2027 and 16-month roles. I am only available January to April 2027, so I pointed it to my own application history. It re-checked the list and replaced four postings. Without that, the market analysis would have described a market I cannot apply to, which defeats the point of the tool.
 - **Real data.** I pointed it to my actual master resume instead of a test file, so the gap analysis and fit scores ran on true information.
-- **Cost gates.** I set a $3 budget and approved each paid phase run separately, so the agent had to state the expected cost before every real run. The total came to about $0.64.
+- **Cost gates.** I set a $3 budget and approved each paid phase run separately, so the agent had to state the expected cost before every real run. The total came to about $0.79, including $0.15 for the demo recording.
 - **Ownership of judgment.** I had it leave every opinion in the evaluation files to me and ask for them directly, so the evals record my assessment, not the model's view of its own work.
 - **Privacy.** I decided the scrubbed resume data could be committed and the raw PDFs could not.
 
