@@ -5,7 +5,7 @@ The legitimacy step (`src/legitimacy.py`) runs in three layers:
 2. **An agent:** DeepSeek V4.1 Flash, with `whois_lookup` and `web_search`, investigates for up to 6 rounds and 10 tool calls. Gemini 3.6 Flash then writes the structured verdict with quoted evidence.
 3. **Rules in code that can only make the verdict stricter.**
 
-All runs below are from 2026-12-09 with `--debug`. The tool calls are copied from the debug log.
+All runs below are from 2026-12-09 (Stripe from 2026-12-10) with `--debug`. The tool calls are copied from the debug log.
 
 ## Summary
 
