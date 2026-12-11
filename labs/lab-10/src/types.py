@@ -70,3 +70,20 @@ def get_category(mime_type: MediaType) -> MediaCategory:
     """
     prefix = mime_type.value.split("/")[0]
     return MediaCategory(prefix)
+
+
+def media_type_from_mime(mime_type: str) -> MediaType:
+    """
+    Look up a MIME type string in the supported types.
+
+    Raises:
+        ValueError: If the MIME type is not one of the 10 supported types,
+            with the bad value and the supported list in the message
+    """
+    try:
+        return MediaType(mime_type)
+    except ValueError:
+        supported = ", ".join(t.value for t in MediaType)
+        raise ValueError(
+            f"Unsupported MIME type {mime_type!r}. Supported types: {supported}"
+        ) from None
