@@ -13,7 +13,8 @@ from .types import (
 
 def _media_type_for_path(path: Path) -> MediaType:
     """Map a file's extension to its MIME type, or raise ValueError naming it."""
-    extension = path.suffix.lstrip(".")
+    # Lower-case so IMG_0001.JPG maps like photo.jpg.
+    extension = path.suffix.lstrip(".").lower()
     if not extension:
         raise ValueError(f"Cannot tell the media type of {path}: it has no file extension")
     if extension not in EXTENSION_TO_MIME:

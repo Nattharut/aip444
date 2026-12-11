@@ -74,14 +74,15 @@ def get_category(mime_type: MediaType) -> MediaCategory:
 
 def media_type_from_mime(mime_type: str) -> MediaType:
     """
-    Look up a MIME type string in the supported types.
+    Look up a MIME type string in the supported types, ignoring case
+    and surrounding whitespace (RFC 2045 type names are case-insensitive).
 
     Raises:
         ValueError: If the MIME type is not one of the 10 supported types,
             with the bad value and the supported list in the message
     """
     try:
-        return MediaType(mime_type)
+        return MediaType(mime_type.strip().lower())
     except ValueError:
         supported = ", ".join(t.value for t in MediaType)
         raise ValueError(

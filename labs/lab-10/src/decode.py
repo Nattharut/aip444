@@ -11,6 +11,7 @@ _BASE64_MARKER = ";base64,"
 
 def _parse(uri: str) -> tuple[DataURI, bytes]:
     """Parse and decode in one pass, so decode_to_bytes does not decode twice."""
+    uri = uri.strip()
     if not uri.startswith(_SCHEME):
         raise ValueError(
             f"Not a Data URI: it must start with 'data:', got {uri[:30]!r}"
@@ -23,8 +24,13 @@ def _parse(uri: str) -> tuple[DataURI, bytes]:
             "Only Base64-encoded Data URIs are supported."
         )
 
-    media_type = media_type_from_mime(header)
+    # Parameters such as ;charset=utf-8 sit between the MIME type and
+    # ;base64, and do not change the type.
+    media_type = media_type_from_mime(header.split(";", 1)[0])
 
+    # Base64 wrapped at 76 characters, or pasted from an email or a log,
+    # carries line breaks and spaces that are not part of the data.
+    payload = "".join(payload.split())
     if not payload:
         raise ValueError("Data URI has an empty Base64 payload")
     try:
@@ -46,6 +52,11 @@ def _parse(uri: str) -> tuple[DataURI, bytes]:
 def parse_data_uri(uri: str) -> DataURI:
     """
     Parse a Data URI string into its components.
+
+    Surrounding whitespace is ignored, whitespace inside the Base64 payload
+    is removed, MIME parameters such as ";charset=utf-8" are accepted and
+    the MIME type is matched case-insensitively. `base64` holds the cleaned
+    payload; `raw` holds the URI as given, minus surrounding whitespace.
 
     Args:
         uri: A complete Data URI string
