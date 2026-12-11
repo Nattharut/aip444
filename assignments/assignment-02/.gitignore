@@ -1,0 +1,10 @@
+# Raw inputs stay on this machine (resume and posting PDFs)
+input/
+*.pdf
+*.docx
+# --mock runs write here instead of data/ and reports/
+.mock-out/
+.venv/
+.env
+# Instructor spec, kept locally and out of the public repo
+ASSIGNMENT.md

@@ -1,0 +1,967 @@
+{
+  "generated_at": "2026-12-09T13:09:37.220012",
+  "posting": {
+    "slug": "software-developer-embedded-systems-i-co-op-canada-cisco",
+    "extracted_at": "2026-12-09T13:08:04.960019",
+    "today_used": "2026-12-09",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "posting": {
+      "title": "Software Developer Embedded Systems I (Co-op) - Canada",
+      "company": "Cisco",
+      "location": "Toronto, ON",
+      "remote_status": "not_listed",
+      "employment_type": "internship_coop",
+      "term": null,
+      "posting_date_evidence": "Reposted 4 days ago",
+      "posting_date_kind": "relative",
+      "posted_date": null,
+      "posting_age_days": 4,
+      "required_skills": [
+        "C",
+        "C++",
+        "Data structures",
+        "Algorithms",
+        "Memory management",
+        "Operating systems",
+        "Concurrency",
+        "TCP/IP",
+        "Ethernet",
+        "Routing",
+        "Switching",
+        "Linux",
+        "Git"
+      ],
+      "preferred_skills": [
+        "Embedded Linux",
+        "POSIX",
+        "Device drivers",
+        "Microcontrollers",
+        "BGP",
+        "OSPF",
+        "VLANs",
+        "Wireshark",
+        "tcpdump",
+        "Python",
+        "Bash",
+        "Test automation",
+        "Build systems",
+        "CI/CD",
+        "Jenkins",
+        "GitHub Actions",
+        "Hardware/software co-design",
+        "FPGA",
+        "GDB",
+        "JTAG",
+        "Agile"
+      ],
+      "soft_skills": [
+        "Problem solving",
+        "Analytical troubleshooting",
+        "Technical curiosity",
+        "Collaboration"
+      ],
+      "seniority": "intern_coop",
+      "experience_years_min": null,
+      "experience_text": "Foundational programming and problem-solving skills in C or C++, with coursework or personal project experience in data structures, algorithms, and memory management.",
+      "education": "Currently enrolled in an undergraduate degree program (Associate's or Bachelor's); qualifying education should be in Computer Science, Computer Engineering, Electrical Engineering, Software Engineering, or a related field.",
+      "equivalent_experience_accepted": false,
+      "salary": null,
+      "responsibilities": [
+        "Design, enhance, and test foundational software for networking platforms",
+        "Collaborate with experienced engineers and cross-functional teams",
+        "Develop dependable software components",
+        "Explore innovative technical approaches",
+        "Solve real-world systems challenges",
+        "Engage in all phases of the software development lifecycle",
+        "Prototype, test, debug, and continuously improve",
+        "Apply technical curiosity to complex systems",
+        "Deliver features that improve performance and reliability"
+      ],
+      "application_instructions": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant position opens. Applications are accepted until further notice.",
+      "sensitive_info_requested": [],
+      "extraction_notes": "Posting is a co-op but also labeled Full-time; employment_type set to internship_coop. Salary ranges listed are for US locations (NYC Metro, Non-Metro NY & Washington) and not Toronto, so salary is null. No co-op term/duration stated. Posting advertises potential future opportunities rather than a currently open exact role."
+    },
+    "age": {
+      "posting_age_days": 4,
+      "basis": "relative_to_capture",
+      "posted_date": "2026-12-05",
+      "llm_value": 4,
+      "note": "4 days before capture 2026-12-09 -> posted 2026-12-05; today 2026-12-09"
+    },
+    "source": {
+      "file_name": "cisco-embedded-systems-coop.pdf",
+      "sha256": "e361ffef5c1c2ab045dfd686d5454c2645d8970b40b393e7e0d7dc519b2dff2b",
+      "pages": 3,
+      "char_count": 8672,
+      "truncated": false,
+      "capture_date": "2026-12-09",
+      "capture_date_source": "pdf_metadata",
+      "emails": [],
+      "urls": [
+        "https://www.linkedin.com/jobs/view/4468300804/"
+      ]
+    },
+    "research": {
+      "status": "ok",
+      "error": null,
+      "researched_at": "2026-12-09T13:08:05.032238",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "queries": [
+        "\"Cisco\" Toronto office engineering co-op software developer",
+        "\"Cisco\" layoffs OR restructuring OR earnings 2026",
+        "\"Cisco\" co-op intern reviews Glassdoor Toronto",
+        "\"Cisco\" Toronto office Kanata campus engineering site"
+      ],
+      "result": {
+        "company_summary": "Cisco is a networking and AI-infrastructure company; its own careers page describes it as \"revolutionizing how data and infrastructure connect and protect organizations in the AI era\" with 40 years of innovation. In Canada it has operated at the Kanata (Ottawa) technology park since 1997, where more than 500 software developers work across networking, cybersecurity, silicon, optical connectivity and secure AI. The Toronto co-op posting is a direct Cisco posting — the same role appears on Cisco's own Talent Bridge recruiting site and Cisco's careers domain, not a staffing agency.",
+        "industry": "Networking / AI infrastructure and cybersecurity",
+        "size": "Roughly 80,000 to 86,000 employees globally (sources differ: \"roughly 80,000\" and \"around 86,000\")",
+        "headquarters": null,
+        "website": null,
+        "recent_news": [
+          {
+            "headline": "Cisco confirms ~4,000 layoffs alongside record Q3 FY2026 earnings",
+            "date": "2026-05-13",
+            "summary": "Alongside fiscal Q3 2026 earnings (revenue of $15.8B, up ~12% year over year), Cisco announced a restructuring cutting close to 4,000 jobs — under 5% of its workforce — with employee notifications beginning 14 May 2026. The company framed it as an AI-focused realignment toward silicon, optics, security and AI rather than a savings-driven cut.",
+            "url": "https://thetechportal.com/2026/05/14/cisco-confirms-4000-layoffs-despite-strong-q3-fy2026-earnings-and-15-8bn-revenue"
+          },
+          {
+            "headline": "Cisco to invest $235 million CAD in Kanata campus modernization",
+            "date": null,
+            "summary": "Cisco Canada is investing $235 million CAD to modernize its Kanata campus, creating next-generation spaces for research, engineering and collaboration; the site hosts more than 500 software developers working on networking, cybersecurity, silicon, optical connectivity and secure AI.",
+            "url": "https://www.linkedin.com/posts/kanata-north-business-association_kanatanorthba-kanatanorth-cisco-activity-7498823522560176129-x7zA"
+          },
+          {
+            "headline": "Earlier round: August 2024 cuts of ~7% of workforce (~5,600 roles)",
+            "date": "2024-08",
+            "summary": "The 2026 restructuring follows previous Cisco workforce reductions in August 2024, when the company announced plans to cut roughly 7% of its workforce — approximately 5,600 positions — described as part of a multi-year realignment.",
+            "url": "https://business20channel.tv/cisco-layoffs-2026-4000-jobs-cut-alongside-record-158b-revenue-quarter-16-may-2026"
+          }
+        ],
+        "culture_signals": [
+          {
+            "signal": "Cisco Systems is rated 4.6 out of 5 stars by interns across 776 Glassdoor reviews, higher than the 4.4 out of 5 average given by all employees.",
+            "sentiment": "positive",
+            "source_url": "https://blog.internset.com/whats-it-like-to-do-an-internship-at-cisco"
+          },
+          {
+            "signal": "Glassdoor intern reviews average 4.3 out of 5, with work-life balance rated the strongest attribute (Blind work-life-balance score 4.3/5).",
+            "sentiment": "positive",
+            "source_url": "https://www.extern.com/post/cisco-internship-guide"
+          },
+          {
+            "signal": "Glassdoor's AI summary says Cisco's culture fosters collaboration and support and it has been a Best Places to Work winner for multiple years (2018–2026), though some reviewers express frustration with middle management's effectiveness.",
+            "sentiment": "mixed",
+            "source_url": "https://www.glassdoor.com/Reviews/Cisco-Technical-undergraduate-intern-Reviews-EI_IE1425.0,5_KO6,36.htm"
+          }
+        ],
+        "applicant_insights": [
+          "The co-op is paid, full-time, on-site, with rolling terms, and Cisco runs these roles across Kanata/Ottawa, Toronto, Montreal and Calgary.",
+          "Co-op engineering teams sit within business groups such as Cisco Networking, Security & Trust, and Supply Chain, working on high-performance routing and switching architectures, low-latency telemetry and hardware-software integration.",
+          "The Cisco Talent Bridge listing for this exact role gives the Toronto location as M5J 0B8 (downtown Toronto).",
+          "Sibling postings exist, including \"Software Developer Embedded Systems II (Co-op) – Canada\" and \"Quality Assurance Developer I (Co-op) - Canada\" in Toronto — worth checking which level fits you best.",
+          "Not found in these results: the specific intern interview process, the exact tech stack for this team, or return-offer rates for the Canadian co-op; the pay/conversion figures cited by one aggregator ($108K–$132K base plus equity for returning new grads) appear US-oriented and should not be assumed for a Toronto co-op."
+        ],
+        "concerns": [
+          "Cisco cut close to 4,000 jobs (under 5% of its workforce) in May 2026, following an earlier round of roughly 5,600 cuts in August 2024 — a multi-year realignment.",
+          "Headcount figures conflict across sources (~80,000 vs ~86,000), and the layoff coverage comes from secondary blogs and news aggregators rather than Cisco's own release.",
+          "Intern rating figures come from aggregator blogs citing Glassdoor rather than Glassdoor directly, and no results describe this specific team's interview process or return-offer rates."
+        ],
+        "sources": [
+          "https://ca.linkedin.com/jobs/view/software-developer-embedded-systems-ii-co-op-%E2%80%93-canada-at-cisco-4473072678",
+          "https://talentbridge.cisco.com/en/job/software-developer-embedded-systems-i-co-op-canada-56450",
+          "https://interninsider.me/internships/cisco/software-developer-embedded-systems-i-co-op-37d4b6dc-0b5b-4240-ac8c-b9fc2a2ae4b3",
+          "https://ca.linkedin.com/jobs/view/quality-assurance-developer-i-co-op-canada-at-cisco-4365573074",
+          "https://medhacloud.com/blog/cisco-layoffs",
+          "https://www.layoffmath.com/en/company/cisco",
+          "https://thetechportal.com/2026/05/14/cisco-confirms-4000-layoffs-despite-strong-q3-fy2026-earnings-and-15-8bn-revenue",
+          "https://business20channel.tv/cisco-layoffs-2026-4000-jobs-cut-alongside-record-158b-revenue-quarter-16-may-2026",
+          "https://www.latestly.com/technology/cisco-layoffs-2026-networking-giant-to-cut-nearly-4000-jobs-to-fund-ai-ambitions-7429216.html",
+          "https://blog.internset.com/whats-it-like-to-do-an-internship-at-cisco",
+          "https://www.extern.com/post/cisco-internship-guide",
+          "https://www.glassdoor.com/Reviews/Cisco-Technical-undergraduate-intern-Reviews-EI_IE1425.0,5_KO6,36.htm",
+          "https://www.linkedin.com/posts/kanata-north-business-association_kanatanorthba-kanatanorth-cisco-activity-7498823522560176129-x7zA",
+          "https://www.linkedin.com/pulse/why-cisco-investing-235-million-cad-canadas-largest-park-raj-juneja-9h46c",
+          "https://careers.cisco.com/global/en/job/CISCISGLOBAL2005619EXTERNALENGLOBAL/Software-Developer-Data-Path-Networking"
+        ],
+        "confidence": "high"
+      }
+    }
+  },
+  "legitimacy": {
+    "assessment": {
+      "verdict": "green",
+      "confidence": "high",
+      "summary": "This is an authentic co-op posting from Cisco Systems, a globally established networking company with a long-registered domain (cisco.com, registered in 1987). While the posting notes it is a talent-pipeline advertisement rather than an immediate opening, there are no red flags of fraud or scam activity associated with the job post itself.",
+      "signals": [
+        {
+          "type": "green",
+          "severity": "major",
+          "category": "domain_age",
+          "finding": "Cisco's corporate domain has been continuously registered for nearly 40 years.",
+          "evidence": "cisco.com: registered 1987-05-14 (39.6 years ago, 14454 days)",
+          "source": "whois",
+          "source_url": null
+        },
+        {
+          "type": "green",
+          "severity": "major",
+          "category": "web_presence",
+          "finding": "Cisco is a well-established multinational employer with extensive operations and engineering hubs in Canada.",
+          "evidence": "In Canada it has operated at the Kanata (Ottawa) technology park since 1997, where more than 500 software developers work across networking, cybersecurity, silicon, optical connectivity and secure AI.",
+          "source": "web_search",
+          "source_url": null
+        },
+        {
+          "type": "green",
+          "severity": "major",
+          "category": "careers_page",
+          "finding": "The exact co-op listing is hosted on Cisco's official recruiting platform.",
+          "evidence": "The same role appears on Cisco's own Talent Bridge recruiting site and Cisco's careers domain, not a staffing agency.",
+          "source": "web_search",
+          "source_url": null
+        },
+        {
+          "type": "green",
+          "severity": "minor",
+          "category": "description_quality",
+          "finding": "The job description outlines clear, relevant engineering skills and qualifications suitable for an embedded software co-op.",
+          "evidence": "Foundational programming and problem-solving skills in C or C++, with coursework or personal project experience in data structures, algorithms, and memory management.",
+          "source": "posting_text",
+          "source_url": null
+        },
+        {
+          "type": "red",
+          "severity": "minor",
+          "category": "description_quality",
+          "finding": "The post is designated as a talent pool ad for future openings rather than an active immediate role.",
+          "evidence": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future.",
+          "source": "posting_text",
+          "source_url": null
+        }
+      ],
+      "checks_not_completed": [],
+      "recommendation": "Feel free to submit your resume. Because Cisco is heavily targeted by recruitment impersonators, ensure you submit your application directly through Cisco's official careers portal or Talent Bridge site rather than through third-party messages.",
+      "safe_next_steps": [
+        "Apply directly through Cisco's Talent Bridge platform (talentbridge.cisco.com) or official careers portal (careers.cisco.com) to ensure your application reaches legitimate recruiters.",
+        "Verify that any recruiter contacting you uses an official @cisco.com email address and decline any requests to interview via chat apps such as Telegram or WhatsApp.",
+        "Never provide banking details, government identification numbers (SIN/SSN), or pay money for equipment during the application process."
+      ]
+    },
+    "final_verdict": "green",
+    "rule_escalations": [],
+    "prechecks": [],
+    "domains": [
+      {
+        "domain": "linkedin.com",
+        "label": "job_board_or_ats",
+        "seen_in": "posting URL"
+      }
+    ],
+    "salary_check": "The posting lists no usable pay figure.",
+    "tool_calls": [
+      {
+        "name": "whois_lookup",
+        "arguments": {
+          "domain": "cisco.com"
+        },
+        "summary": "cisco.com: registered 1987-05-14 (39.6 yrs)"
+      },
+      {
+        "name": "web_search",
+        "arguments": {
+          "query": "\"Cisco\" scam OR fraud fake job offer co-op recruitment",
+          "site": null
+        },
+        "summary": "5 results (reddit.com, community.cisco.com, cs-recruiters.com)"
+      }
+    ],
+    "error": null
+  },
+  "fit": {
+    "score": 44,
+    "band": "stretch",
+    "band_message": "Stretch: worth applying if the role excites you. Use the positioning advice below.",
+    "rows": [
+      {
+        "requirement": {
+          "id": "R1",
+          "kind": "required_skill",
+          "text": "C",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: C",
+        "note": "Highlight C programming coursework or specific projects using C.",
+        "earned": 1.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R2",
+          "kind": "required_skill",
+          "text": "C++",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: C++",
+        "note": "Mention C++ academic projects or assignments to demonstrate practical proficiency.",
+        "earned": 1.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R3",
+          "kind": "required_skill",
+          "text": "Data structures",
+          "weight": 1.0
+        },
+        "status": "partial",
+        "resume_evidence": "Computer Programming and Analysis (Advanced Diploma), Seneca Polytechnic",
+        "note": "Detail specific data structures implemented during coursework or personal projects.",
+        "earned": 0.5,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R4",
+          "kind": "required_skill",
+          "text": "Algorithms",
+          "weight": 1.0
+        },
+        "status": "partial",
+        "resume_evidence": "Computer Programming and Analysis (Advanced Diploma), Seneca Polytechnic",
+        "note": "Add examples of algorithmic problem-solving or complexity analysis from coursework.",
+        "earned": 0.5,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R5",
+          "kind": "required_skill",
+          "text": "Memory management",
+          "weight": 1.0
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Emphasize dynamic memory allocation experience in C/C++ to cover this gap.",
+        "earned": 0.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R6",
+          "kind": "required_skill",
+          "text": "Operating systems",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: Linux, macOS",
+        "note": "Clarify understanding of operating system concepts such as process scheduling and system calls.",
+        "earned": 1.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R7",
+          "kind": "required_skill",
+          "text": "Concurrency",
+          "weight": 1.0
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Highlight any multi-threading or concurrent programming experience from coursework.",
+        "earned": 0.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R8",
+          "kind": "required_skill",
+          "text": "TCP/IP",
+          "weight": 1.0
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Gain or showcase foundational knowledge of network protocols and socket programming.",
+        "earned": 0.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R9",
+          "kind": "required_skill",
+          "text": "Ethernet",
+          "weight": 1.0
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Mention any exposure to layer 2 networking fundamentals in coursework.",
+        "earned": 0.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R10",
+          "kind": "required_skill",
+          "text": "Routing",
+          "weight": 1.0
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Review basic routing concepts and protocols to address this networking requirement.",
+        "earned": 0.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R11",
+          "kind": "required_skill",
+          "text": "Switching",
+          "weight": 1.0
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Highlight networking concepts learned during post-secondary studies.",
+        "earned": 0.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R12",
+          "kind": "required_skill",
+          "text": "Linux",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: Linux",
+        "note": "Specify command-line utility and shell environment experience on Linux.",
+        "earned": 1.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "R13",
+          "kind": "required_skill",
+          "text": "Git",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: Git",
+        "note": "Point to project repositories demonstrating version control practices.",
+        "earned": 1.0,
+        "possible": 1.0
+      },
+      {
+        "requirement": {
+          "id": "P1",
+          "kind": "preferred_skill",
+          "text": "Embedded Linux",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Build a simple project on an embedded Linux system like Raspberry Pi.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P2",
+          "kind": "preferred_skill",
+          "text": "POSIX",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Mention any POSIX API system programming experience in C/C++.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P3",
+          "kind": "preferred_skill",
+          "text": "Device drivers",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Highlight low-level systems programming concepts from your engineering background.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P4",
+          "kind": "preferred_skill",
+          "text": "Microcontrollers",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Mention any hands-on experience with microcontrollers such as Arduino or STM32.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P5",
+          "kind": "preferred_skill",
+          "text": "BGP",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Familiarize yourself with core BGP routing protocol concepts.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P6",
+          "kind": "preferred_skill",
+          "text": "OSPF",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Review interior gateway routing protocols like OSPF.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P7",
+          "kind": "preferred_skill",
+          "text": "VLANs",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Add any network configuration or virtual LAN knowledge to the resume.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P8",
+          "kind": "preferred_skill",
+          "text": "Wireshark",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Utilize Wireshark for network packet analysis in personal projects.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P9",
+          "kind": "preferred_skill",
+          "text": "tcpdump",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Demonstrate CLI packet capturing skills using tcpdump on Linux.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P10",
+          "kind": "preferred_skill",
+          "text": "Python",
+          "weight": 0.5
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: Python; Project: Data Visualization Dashboard",
+        "note": "Leverage Python scripting experience for test automation and tool development.",
+        "earned": 0.254,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P11",
+          "kind": "preferred_skill",
+          "text": "Bash",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Include shell scripting examples used in build automation or Linux setup.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P12",
+          "kind": "preferred_skill",
+          "text": "Test automation",
+          "weight": 0.5
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: Cypress",
+        "note": "Frame Cypress automated testing experience as transferable test automation skill.",
+        "earned": 0.254,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P13",
+          "kind": "preferred_skill",
+          "text": "Build systems",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Mention familiarity with build tools like Make, CMake, or GCC compilation flags.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P14",
+          "kind": "preferred_skill",
+          "text": "CI/CD",
+          "weight": 0.5
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: GitHub Actions",
+        "note": "Highlight CI/CD workflow automation using GitHub Actions.",
+        "earned": 0.254,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P15",
+          "kind": "preferred_skill",
+          "text": "Jenkins",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Mention exposure to Jenkins or generic CI pipeline tools if applicable.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P16",
+          "kind": "preferred_skill",
+          "text": "GitHub Actions",
+          "weight": 0.5
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: GitHub Actions",
+        "note": "Emphasize automated workflow creation in GitHub Actions.",
+        "earned": 0.254,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P17",
+          "kind": "preferred_skill",
+          "text": "Hardware/software co-design",
+          "weight": 0.5
+        },
+        "status": "partial",
+        "resume_evidence": "Bachelor of Engineering in Nanotechnology Engineering; Project: Data Visualization Dashboard (SCADA)",
+        "note": "Connect engineering hardware background and SCADA integrations to hardware/software co-design.",
+        "earned": 0.127,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P18",
+          "kind": "preferred_skill",
+          "text": "FPGA",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Include any coursework covering digital logic or FPGA design.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P19",
+          "kind": "preferred_skill",
+          "text": "GDB",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Practice command-line debugging of C/C++ applications with GDB.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P20",
+          "kind": "preferred_skill",
+          "text": "JTAG",
+          "weight": 0.5
+        },
+        "status": "missing",
+        "resume_evidence": null,
+        "note": "Reference hardware debugging or boundary-scan testing experience if available.",
+        "earned": 0.0,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "P21",
+          "kind": "preferred_skill",
+          "text": "Agile",
+          "weight": 0.5
+        },
+        "status": "met",
+        "resume_evidence": "Skills section: Agile",
+        "note": "Mention participation in Agile sprints during team capstone projects.",
+        "earned": 0.254,
+        "possible": 0.254
+      },
+      {
+        "requirement": {
+          "id": "E1",
+          "kind": "experience",
+          "text": "Foundational programming and problem-solving skills in C or C++, with coursework or personal project experience in data structures, algorithms, and memory management.",
+          "weight": 2.0
+        },
+        "status": "partial",
+        "resume_evidence": "Skills section: C, C++; Computer Programming and Analysis student at Seneca Polytechnic",
+        "note": "Elaborate on C/C++ projects specifically highlighting data structures and memory management.",
+        "earned": 1.0,
+        "possible": 2.0
+      },
+      {
+        "requirement": {
+          "id": "D1",
+          "kind": "education",
+          "text": "Currently enrolled in an undergraduate degree program (Associate's or Bachelor's); qualifying education should be in Computer Science, Computer Engineering, Electrical Engineering, Software Engineering, or a related field.",
+          "weight": 1.0
+        },
+        "status": "met",
+        "resume_evidence": "Computer Programming and Analysis (Advanced Diploma) at Seneca Polytechnic; Bachelor of Engineering in Nanotechnology Engineering at Chulalongkorn University",
+        "note": "Highlight both the post-secondary programming diploma in progress and prior engineering degree.",
+        "earned": 1.0,
+        "possible": 1.0
+      }
+    ],
+    "breakdown": {
+      "required_skill": {
+        "met": 5.0,
+        "partial": 2.0,
+        "missing": 6.0,
+        "unassessed": 0.0,
+        "earned": 6.0,
+        "possible": 13.0
+      },
+      "preferred_skill": {
+        "met": 5.0,
+        "partial": 1.0,
+        "missing": 15.0,
+        "unassessed": 0.0,
+        "earned": 1.397,
+        "possible": 5.334
+      },
+      "experience": {
+        "met": 0.0,
+        "partial": 1.0,
+        "missing": 0.0,
+        "unassessed": 0.0,
+        "earned": 1.0,
+        "possible": 2.0
+      },
+      "education": {
+        "met": 1.0,
+        "partial": 0.0,
+        "missing": 0.0,
+        "unassessed": 0.0,
+        "earned": 1.0,
+        "possible": 1.0
+      }
+    },
+    "transferable_strengths": [
+      "Prior engineering degree (Nanotechnology Engineering) providing strong analytical and problem-solving fundamentals",
+      "Over 2.5 years of professional experience leading technical project delivery, schedules, and cross-functional teams",
+      "Experience integrating software with industrial hardware control systems (SCADA)"
+    ],
+    "summary": "The candidate meets core programming foundations with C, C++, Python, Linux, and Git listed alongside an active Computer Programming diploma and prior engineering degree. While missing specific networking protocol skills (TCP/IP, Ethernet, BGP) and embedded tooling (GDB, JTAG, microcontrollers), their engineering background and professional project leadership offer strong transferable capability for an entry-level co-op role."
+  },
+  "advice": {
+    "fit_narrative": "Stretch: worth applying if the role excites you. Use the positioning advice below. Your primary strengths lie in your solid programming foundation with C, C++, and Linux from your post-secondary coursework, combined with your prior Bachelor of Engineering background and hands-on SCADA industrial system integration experience. While the role asks for deep networking protocol knowledge like TCP/IP and embedded tooling such as GDB or microcontrollers, your background in hardware/software environments and 2.5 years of engineering project leadership give you a strong technical problem-solving base. Positioning your C/C++ coursework, Linux usage, and hardware-adjacent engineering experience front and center will present you as a capable and adaptable co-op candidate.",
+    "resume_adaptation": [
+      {
+        "section": "skills",
+        "change": "Reorder the Languages and Systems skills to lead with C, C++, Python, Linux, and Git before web frameworks.",
+        "reason": "The posting specifically lists C, C++, Linux, and Git as core required skills for the embedded systems role.",
+        "example_wording": "Languages & Systems: C, C++, Python, Linux, Git, SQL, Java, JavaScript, TypeScript, macOS"
+      },
+      {
+        "section": "summary",
+        "change": "Reframe the summary to emphasize C/C++ programming foundations, Linux OS, and hardware/software systems experience from your engineering degree and SCADA project.",
+        "reason": "The role focuses on foundational C/C++ embedded software and systems problem solving rather than web application development.",
+        "example_wording": "Computer Programming and Analysis student at Seneca Polytechnic (GPA 3.9) with a Bachelor of Engineering background. Proficient in C, C++, Python, and Linux systems programming, with project experience integrating SCADA industrial hardware systems and automated workflows in Git/GitHub Actions. Brings 2.5 years of technical project leadership and cross-functional problem solving."
+      },
+      {
+        "section": "projects",
+        "change": "Detail low-level data structure and memory management implementations within C/C++ coursework under education or coursework projects.",
+        "reason": "Requirements R3 and R5 ask for explicit memory management and data structures experience in C/C++.",
+        "example_wording": "Implemented custom data structures and dynamic memory management in C/C++ coursework, applying explicit pointer allocation and resource cleanup techniques."
+      },
+      {
+        "section": "projects",
+        "change": "Highlight hardware-software integration and analytical troubleshooting in the Data Visualization Dashboard project.",
+        "reason": "Demonstrates transferable skills for hardware/software co-design (P17) and systems troubleshooting.",
+        "example_wording": "Data Visualization Dashboard: Integrated live process data from industrial SCADA systems into Python analytical visual dashboards to improve operational efficiency for non-technical stakeholders."
+      },
+      {
+        "section": "skills",
+        "change": "Explicitly group testing and DevOps tools, pairing Cypress and GitHub Actions with Linux script execution.",
+        "reason": "Addresses preferred requirements for test automation (P12) and CI/CD (P14/P16).",
+        "example_wording": "DevOps & Testing: GitHub Actions (CI/CD), Git, Cypress, Linux CLI"
+      },
+      {
+        "section": "experience",
+        "change": "Emphasize technical troubleshooting, requirements engineering, and quality control during your Senior Engineer role at Charoen Pokphand Foods.",
+        "reason": "Aligns with soft skills required: analytical troubleshooting, collaboration, and engaging in the development lifecycle.",
+        "example_wording": "Led solution delivery projects from planning through rollout, evaluating vendor technical specifications and performing implementation testing and quality control for system deployments."
+      }
+    ],
+    "cover_letter": {
+      "opening_hook": "As a Seneca Polytechnic programming student with a Bachelor of Engineering background and practical experience connecting software with industrial hardware data, I am excited to apply for the Software Developer Embedded Systems Co-op opportunity at Cisco Toronto.",
+      "emphasize": [
+        {
+          "point": "Solid foundation in core programming languages and operating systems including C, C++, and Linux.",
+          "supporting_evidence": "Completed coursework in C and C++ programming at Seneca Polytechnic alongside active Linux and Git usage."
+        },
+        {
+          "point": "Practical experience integrating software with physical industrial systems.",
+          "supporting_evidence": "Integrated live SCADA process data into Python visualization dashboards during project development."
+        },
+        {
+          "point": "Proven engineering background with cross-functional leadership and analytical troubleshooting.",
+          "supporting_evidence": "Spent 2.5 years as a Senior Engineer at Charoen Pokphand Foods, owning technical schedules, quality control, and executive reporting."
+        }
+      ],
+      "address_gaps": [
+        {
+          "gap": "Lack of direct networking protocol experience (TCP/IP, Ethernet, BGP/OSPF)",
+          "framing": "While my background focuses on core C/C++ programming and hardware-software systems, I am actively broadening my networking foundation by studying socket programming and TCP/IP protocol architectures."
+        },
+        {
+          "gap": "Limited embedded debugging tool exposure (GDB, JTAG, microcontrollers)",
+          "framing": "Though my primary software development has been in systems and application coursework, my Nanotechnology Engineering background equips me to rapidly master low-level hardware debugging toolchains like GDB."
+        }
+      ],
+      "company_angles": [
+        {
+          "angle": "Cisco's major CAD $235 million investment in modernizing Canadian R&D and engineering hubs to drive next-generation networking and AI infrastructure.",
+          "source": "https://www.linkedin.com/posts/kanata-north-business-association_kanatanorthba-kanatanorth-cisco-activity-7498823522560176129-x7zA"
+        },
+        {
+          "angle": "Cisco's commitment to high-performance networking platforms and low-latency systems software across Canadian engineering teams.",
+          "source": "https://talentbridge.cisco.com/en/job/software-developer-embedded-systems-i-co-op-canada-56450"
+        }
+      ],
+      "tone_notes": "Maintain a professional, analytical, and curious tone. Highlight your engineering problem-solving mindset, eagerness to learn embedded networking protocols, and proven collaboration abilities."
+    },
+    "interview_prep": {
+      "likely_questions": [
+        {
+          "question": "How do you manage dynamic memory allocation and prevent memory leaks in C or C++?",
+          "type": "technical",
+          "why_likely": "The posting lists memory management, C, and C++ as core requirements.",
+          "answer_strategy": "Explain explicit allocation (malloc/free in C, new/delete or smart pointers in C++), discuss tracking pointer ownership, and mention using defensive coding practices during coursework."
+        },
+        {
+          "question": "Can you walk us through how you integrated software with hardware in your SCADA dashboard project?",
+          "type": "technical",
+          "why_likely": "The posting asks for hardware/software co-design concepts and real-world systems troubleshooting.",
+          "answer_strategy": "Detail how process data from SCADA sensors was ingested, structured, and processed in Python to build clear visual feedback for decision-making."
+        },
+        {
+          "question": "Describe a time when you had to troubleshoot a complex technical issue or system bug.",
+          "type": "behavioral",
+          "why_likely": "Analytical troubleshooting and problem solving are highlighted soft skills in the posting.",
+          "answer_strategy": "Use the STAR method referencing your Senior Engineer role at Charoen Pokphand Foods, explaining how you isolated root causes during deployment testing and verified the resolution."
+        },
+        {
+          "question": "Why are you interested in embedded networking software at Cisco?",
+          "type": "company",
+          "why_likely": "Cisco evaluates technical curiosity and alignment with their core networking domain.",
+          "answer_strategy": "Connect your engineering background to Cisco's mission of building reliable data and network infrastructure, expressing strong curiosity about embedded Linux systems."
+        },
+        {
+          "question": "What is the difference between a process and a thread in an Operating System?",
+          "type": "technical",
+          "why_likely": "Operating systems and concurrency are explicit core requirements.",
+          "answer_strategy": "Define processes as separate address spaces and threads as shared memory execution units within a process, mentioning synchronization considerations like mutexes."
+        },
+        {
+          "question": "How do you approach working on cross-functional teams when technical specifications are evolving?",
+          "type": "behavioral",
+          "why_likely": "Collaboration across all phases of the software development lifecycle is a key responsibility.",
+          "answer_strategy": "Reference your experience bridging engineering and business teams at Charoen Pokphand Foods, emphasizing clear communication and iterative testing."
+        }
+      ],
+      "brush_up": [
+        {
+          "skill": "C/C++ Dynamic Memory & Pointers",
+          "why": "Core requirement for foundational embedded systems development at Cisco.",
+          "quick_prep": "Review pointer arithmetic, stack vs. heap allocation, malloc/free, and smart pointers (std::unique_ptr, std::shared_ptr)."
+        },
+        {
+          "skill": "TCP/IP Stack & Networking Basics",
+          "why": "Essential domain knowledge for Cisco networking platforms.",
+          "quick_prep": "Study the OSI 7-layer model, TCP 3-way handshake, IP packet headers, and socket programming principles."
+        },
+        {
+          "skill": "Linux Systems Programming & CLI",
+          "why": "Primary development platform and operating system environment specified.",
+          "quick_prep": "Refresh common Linux system calls, process management utilities (ps, top, kill), and basic bash commands."
+        },
+        {
+          "skill": "GDB Debugging Fundamentals",
+          "why": "Standard command-line debugging tool listed in preferred skills.",
+          "quick_prep": "Practice basic GDB workflow commands (break, run, step, next, print, backtrace) on a compiled C program."
+        }
+      ],
+      "company_research_todo": [
+        "Research Cisco Canada's engineering presence across Toronto and Kanata.",
+        "Review Cisco's core networking hardware and software products (routing, switching, and silicon architecture).",
+        "Understand Cisco's strategic focus on AI infrastructure and secure networking connectivity."
+      ],
+      "talking_points": [
+        {
+          "their_need": "Foundational programming skills in C/C++ and memory management.",
+          "your_experience": "Completed post-secondary coursework in C and C++ at Seneca Polytechnic with a 3.9 GPA."
+        },
+        {
+          "their_need": "Hardware/software co-design and systems troubleshooting.",
+          "your_experience": "Nanotechnology Engineering degree combined with SCADA industrial data integration project experience."
+        },
+        {
+          "their_need": "Cross-functional collaboration and analytical problem solving.",
+          "your_experience": "Over 2.5 years leading solution delivery and vendor implementation testing as a Senior Engineer at Charoen Pokphand Foods."
+        },
+        {
+          "their_need": "Continuous integration and development lifecycle engagement.",
+          "your_experience": "Configured automated workflow pipelines using GitHub Actions, Git version control, and Agile sprint practices."
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "cost_usd": 0.070899,
+  "models": {
+    "extract": "deepseek/deepseek-v4.1-flash-1017",
+    "agents": "deepseek/deepseek-v4.1-flash-1017",
+    "synthesis": "google/gemini-3.6-flash"
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "generated_at": "2026-12-10T21:41:02.196097",
+  "resume_sha256": "e3409899122315f4931aacfc1b88eaf5de74e112c34a93b788ca7edb6714c5c2",
+  "market_fingerprint": "8bdf28980a0ad69e8fc033989af68f5273657f188e95f3a21b3a603b9a17672b",
+  "model": "deepseek/deepseek-v4.1-flash-1017 (research) + google/gemini-3.6-flash (analysis)",
+  "queries": [
+    "AWS Certified Cloud Practitioner CLF-C02 exam fee cost USD 2026",
+    "Hugging Face Agents Course free LLM course duration units",
+    "Microsoft AZ-900 Azure Fundamentals exam price USD"
+  ],
+  "match_table": [
+    {
+      "skill": "Python",
+      "postings_pct": 75.0,
+      "status": "listed"
+    },
+    {
+      "skill": "SQL",
+      "postings_pct": 75.0,
+      "status": "listed"
+    },
+    {
+      "skill": "AWS",
+      "postings_pct": 75.0,
+      "status": "absent"
+    },
+    {
+      "skill": "JavaScript",
+      "postings_pct": 50.0,
+      "status": "listed"
+    },
+    {
+      "skill": "CI/CD",
+      "postings_pct": 50.0,
+      "status": "absent"
+    },
+    {
+      "skill": "Git",
+      "postings_pct": 50.0,
+      "status": "listed"
+    },
+    {
+      "skill": "Java",
+      "postings_pct": 37.5,
+      "status": "listed"
+    },
+    {
+      "skill": "TypeScript",
+      "postings_pct": 37.5,
+      "status": "listed"
+    },
+    {
+      "skill": "Node.js",
+      "postings_pct": 37.5,
+      "status": "listed"
+    },
+    {
+      "skill": "React",
+      "postings_pct": 37.5,
+      "status": "listed"
+    },
+    {
+      "skill": "LLMs",
+      "postings_pct": 37.5,
+      "status": "absent"
+    },
+    {
+      "skill": "Algorithms",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "C#",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "Data structures",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "Go",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "HTML",
+      "postings_pct": 25.0,
+      "status": "listed"
+    },
+    {
+      "skill": "MySQL",
+      "postings_pct": 25.0,
+      "status": "listed"
+    },
+    {
+      "skill": "Object-oriented programming",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "unit testing",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "Agile",
+      "postings_pct": 25.0,
+      "status": "listed"
+    },
+    {
+      "skill": "Azure",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "Jest",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "Playwright",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "REST APIs",
+      "postings_pct": 25.0,
+      "status": "listed"
+    },
+    {
+      "skill": "Google Cloud",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "Machine Learning",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "NoSQL",
+      "postings_pct": 25.0,
+      "status": "absent"
+    },
+    {
+      "skill": "Spark",
+      "postings_pct": 25.0,
+      "status": "absent"
+    }
+  ],
+  "analysis": {
+    "summary": "With a 3.9 GPA in Computer Programming and Analysis at Seneca Polytechnic and a full-stack project portfolio featuring React, TypeScript, Node.js, Express, and PostgreSQL, your core software stack strongly aligns with what Canadian employers demand for early 2027 co-op and intern positions. Your primary gap is AWS, which appears in 75% of analyzed job postings as a preferred skill but is currently missing from your resume. Additionally, while you have experience in automated testing, CI/CD, and machine learning, those skills are buried or omitted from your project descriptions. Reframing your existing hands-on experience as quick wins while pursuing AWS cloud deployment and LLM agent integration will place you in the top tier of candidates.",
+    "strengths": [
+      {
+        "item": "Core Full-Stack Stack (Python, SQL, JavaScript, React, Node.js)",
+        "market_frequency": "6 of 8 postings (75%) for Python and SQL; 4 of 8 (50%) for JavaScript; 3 of 8 (37.5%) for React and Node.js",
+        "resume_evidence": "Skills section lists Python, SQL, JavaScript, TypeScript, React, Node.js, Express, and PostgreSQL; project experience includes 9-screen React/TypeScript Deepfake Detection frontend and a Node.js/Express Receipt Management API.",
+        "how_to_leverage": "Highlight your ability to deliver end-to-end web applications by emphasizing PostgreSQL database integration alongside React/TypeScript UIs directly in your summary statement."
+      },
+      {
+        "item": "Professional Software Engineering & Cross-Functional Leadership",
+        "market_frequency": "6 of 8 postings (75%) ask for communication; 5 of 8 (62.5%) emphasize collaboration and teamwork",
+        "resume_evidence": "2.5 years as Senior Engineer at Charoen Pokphand Foods managing schedules, budgets, vendor reviews, and executive reporting; Seneca HELIX Entrepreneurship Intern validating StockMate.",
+        "how_to_leverage": "Position your prior engineering role as proof of workplace maturity, project delivery, cross-functional communication, and technical leadership that sets you apart from standard 3rd-year CS students."
+      },
+      {
+        "item": "Version Control & Agile Methodology",
+        "market_frequency": "4 of 8 postings (50%) require Git; 2 of 8 (25%) request Agile and Jira",
+        "resume_evidence": "Skills section explicitly lists Git, Jira, Agile, and SDLC; Receipt Management project evidence shows authoring 34 of 41 commits.",
+        "how_to_leverage": "Emphasize your git workflow discipline and familiarity with sprint-based development across capstone and team projects."
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "CI/CD Pipeline Visibility",
+        "category": "keyword",
+        "market_frequency": "4 of 8 postings (50.0%)",
+        "demand": "high",
+        "current_state": "Resume lists 'GitHub Actions' in the Skills section as a tool, but no project bullet shows an active pipeline.",
+        "level": "quick_win",
+        "why_this_level": "The tool is already listed in your skills section; adding a specific bullet to your existing repository and resume requires under an hour.",
+        "actions": [
+          {
+            "step": "Add a GitHub Actions YAML workflow to your Receipt Management repository that automatically installs dependencies and runs build checks on push.",
+            "resource": "GitHub Actions Documentation",
+            "url": null,
+            "estimated_time": "2 hours",
+            "cost": "free"
+          },
+          {
+            "step": "Update the Receipt Management project section on your resume to detail the automated CI pipeline using GitHub Actions.",
+            "resource": null,
+            "url": null,
+            "estimated_time": "15 minutes",
+            "cost": "free"
+          }
+        ]
+      },
+      {
+        "gap": "Automated & Unit Testing (Jest, Playwright, Pytest)",
+        "category": "hard_skill",
+        "market_frequency": "2 of 8 postings (25.0%) request unit testing; 25.0% request Jest or Playwright",
+        "demand": "medium",
+        "current_state": "Skills section lists 'Cypress' as a tool, but no project description mentions writing unit tests or automated test suites.",
+        "level": "quick_win",
+        "why_this_level": "You already have Cypress in your skills section and solid JavaScript/TypeScript project experience; framing and writing initial test suites takes only a few days.",
+        "actions": [
+          {
+            "step": "Add Jest and Supertest unit/integration tests covering authentication and API endpoints in your Receipt Management backend.",
+            "resource": "Jest Testing Framework",
+            "url": null,
+            "estimated_time": "1 weekend",
+            "cost": "free"
+          },
+          {
+            "step": "Implement a Playwright end-to-end automated UI test for the image upload and verdict workflows in your Deepfake Detection App.",
+            "resource": "Playwright Documentation",
+            "url": null,
+            "estimated_time": "1 weekend",
+            "cost": "free"
+          }
+        ]
+      },
+      {
+        "gap": "Machine Learning Keyword Framing",
+        "category": "keyword",
+        "market_frequency": "2 of 8 postings (25.0%)",
+        "demand": "low",
+        "current_state": "Technologies list 'YOLO' under Data Visualization Dashboard and keywords include 'AI-generated image detection', but the phrase 'Machine Learning' is not explicitly listed under skills.",
+        "level": "quick_win",
+        "why_this_level": "You already have hands-on experience using computer vision (YOLO) and deepfake screening models, so this is purely a resume visibility fix.",
+        "actions": [
+          {
+            "step": "Add 'Applied Machine Learning (YOLO, Computer Vision)' to your Skills section and highlight model evaluation metrics in your project descriptions.",
+            "resource": null,
+            "url": null,
+            "estimated_time": "30 minutes",
+            "cost": "free"
+          }
+        ]
+      },
+      {
+        "gap": "Explicit Object-Oriented Programming (OOP) & NoSQL Keywords",
+        "category": "keyword",
+        "market_frequency": "2 of 8 postings (25.0%) for OOP; 2 of 8 (25.0%) for NoSQL",
+        "demand": "low",
+        "current_state": "Resume lists 'Java', 'C++', and 'MongoDB', but lacks the explicit ATS keywords 'Object-Oriented Programming' and 'NoSQL'.",
+        "level": "quick_win",
+        "why_this_level": "The underlying technical competencies exist in your projects and coursework; only keyword adjustments on your resume are needed.",
+        "actions": [
+          {
+            "step": "Update your Skills section to explicitly state 'Object-Oriented Programming (Java, C++, TypeScript)' and 'NoSQL Databases (MongoDB/Mongoose)'.",
+            "resource": null,
+            "url": null,
+            "estimated_time": "15 minutes",
+            "cost": "free"
+          }
+        ]
+      },
+      {
+        "gap": "Generative AI, LLM Frameworks & AI Agents",
+        "category": "hard_skill",
+        "market_frequency": "3 of 8 postings (37.5%)",
+        "demand": "medium",
+        "current_state": "Resume features a Deepfake Detection App using AI-generated image classification, but shows no direct work with LLMs, prompt engineering, or agentic tools.",
+        "level": "short_term",
+        "why_this_level": "Building a working LLM agent integration into an existing application using open-source frameworks requires 10 to 20 hours of hands-on learning.",
+        "actions": [
+          {
+            "step": "Complete the free Hugging Face AI Agents Course covering smolagents and agent workflows.",
+            "resource": "Hugging Face AI Agents Course",
+            "url": "https://freecerthub.com/en/cert/huggingface-ai-agents",
+            "estimated_time": "2 weeks (10 hours/week)",
+            "cost": "free"
+          },
+          {
+            "step": "Extend the Deepfake Detection App by integrating an LLM API to automatically generate natural-language forensic explanations alongside confidence scores.",
+            "resource": "OpenAI / Anthropic API Docs",
+            "url": null,
+            "estimated_time": "1 weekend",
+            "cost": "free"
+          }
+        ]
+      },
+      {
+        "gap": "Data Structures & Algorithms Interview Readiness",
+        "category": "hard_skill",
+        "market_frequency": "2 of 8 postings (25.0%)",
+        "demand": "low",
+        "current_state": "No mention of Data Structures and Algorithms coursework or technical problem-solving on the resume.",
+        "level": "short_term",
+        "why_this_level": "Practicing core algorithm patterns and data structures for technical interview screens requires regular practice over several weeks.",
+        "actions": [
+          {
+            "step": "Solve the NeetCode 150 practice problem set focusing on arrays, trees, graphs, and dynamic programming.",
+            "resource": "NeetCode 150",
+            "url": null,
+            "estimated_time": "4 weeks (5 hours/week)",
+            "cost": "free"
+          },
+          {
+            "step": "Add 'Relevant Coursework: Data Structures & Algorithms, Database Systems' under your Seneca Polytechnic entry.",
+            "resource": null,
+            "url": null,
+            "estimated_time": "15 minutes",
+            "cost": "free"
+          }
+        ]
+      },
+      {
+        "gap": "Amazon Web Services (AWS) Infrastructure",
+        "category": "hard_skill",
+        "market_frequency": "6 of 8 postings (75.0%)",
+        "demand": "high",
+        "current_state": "Skills section lists 'basic cloud concepts', but no AWS services are named or demonstrated in projects.",
+        "level": "medium_term",
+        "why_this_level": "Developing practical proficiency with AWS services and earning a foundational credential requires 20 to 30 hours of focused study and project deployment work across several weeks.",
+        "actions": [
+          {
+            "step": "Complete the free AWS Skill Builder Cloud Practitioner Essentials course and obtain the AWS Certified Cloud Practitioner credential.",
+            "resource": "AWS Certified Cloud Practitioner (CLF-C02)",
+            "url": "https://planetcert.com/resources/aws-cloud-practitioner-exam-fee-2026-current-price-and",
+            "estimated_time": "3 weeks (10 hours/week)",
+            "cost": "USD $100 exam fee"
+          },
+          {
+            "step": "Deploy the Receipt Management Web App on AWS Free Tier using S3 for image storage, RDS for PostgreSQL, and EC2 or Lambda for API hosting.",
+            "resource": "AWS Free Tier Documentation",
+            "url": null,
+            "estimated_time": "1 weekend",
+            "cost": "free"
+          }
+        ]
+      },
+      {
+        "gap": "Secondary Cloud Platforms (Azure & Google Cloud)",
+        "category": "hard_skill",
+        "market_frequency": "2 of 8 postings (25.0%) for Azure; 2 of 8 (25.0%) for Google Cloud",
+        "demand": "low",
+        "current_state": "Neither Azure nor Google Cloud is listed on the resume.",
+        "level": "medium_term",
+        "why_this_level": "Chasing secondary cloud platforms before mastering AWS is inefficient; if desired, basic certification takes several weeks of study.",
+        "actions": [
+          {
+            "step": "After completing AWS certification, review Microsoft Learn's free preparation module for the Microsoft Certified: Azure Fundamentals (AZ-900) exam if targeting enterprise/finance roles.",
+            "resource": "Microsoft Azure Fundamentals (AZ-900)",
+            "url": "https://certiguard.io/certifications/azure-fundamentals-az-900",
+            "estimated_time": "2 weeks (10 hours/week)",
+            "cost": "USD $99 exam fee"
+          }
+        ]
+      },
+      {
+        "gap": "Enterprise & Systems Languages (C#, Go, PySpark)",
+        "category": "hard_skill",
+        "market_frequency": "2 of 8 postings (25.0%) for C#; 2 of 8 (25.0%) for Go; 2 of 8 (25.0%) for Spark",
+        "demand": "low",
+        "current_state": "Resume focuses on Python, Java, C/C++, and JavaScript/TypeScript without exposure to C#, Go, or Spark.",
+        "level": "medium_term",
+        "why_this_level": "Learning a new language backend ecosystem to production-ready depth takes weeks of dedicated project development; priority should remain on AWS and Python/Node full-stack strength.",
+        "actions": [
+          {
+            "step": "If targeting specific enterprise backend job postings in financial services, build a small ASP.NET Core Web API microservice in C#.",
+            "resource": "Microsoft Learn C# Path",
+            "url": null,
+            "estimated_time": "3 weeks (10 hours/week)",
+            "cost": "free"
+          }
+        ]
+      }
+    ],
+    "unique_value": [
+      {
+        "asset": "2.5 Years Senior Engineering Leadership at Charoen Pokphand Foods",
+        "why_it_differentiates": "Most co-op candidates have zero professional workplace experience. Your track record of managing project budgets, vendor evaluations, cross-functional engineering teams, and executive briefings demonstrates immediate workplace maturity.",
+        "how_to_present": "Highlight your professional background in your resume summary and interview answers, framing yourself as a mature career switcher who understands project ownership and business outcomes."
+      },
+      {
+        "asset": "Interdisciplinary STEM Degree (Nanotechnology Engineering, B.Eng.)",
+        "why_it_differentiates": "Demonstrates rigorous mathematical, analytical, and scientific problem-solving ability alongside your high 3.9 GPA in Computer Programming.",
+        "how_to_present": "Keep your B.Eng. degree visible in your education section to signal strong academic foundations and engineering analytical discipline."
+      },
+      {
+        "asset": "Entrepreneurship & Rapid Product Validation (Seneca HELIX Internship)",
+        "why_it_differentiates": "Proves product thinking, user research capability, and independent initiative by taking the StockMate prototype from validation to roadmap.",
+        "how_to_present": "Frame your Seneca HELIX experience to highlight self-driven initiative, product validation skills, and full-lifecycle system planning."
+      }
+    ],
+    "priority_plan": [
+      "Step 1 (Quick Win): Update resume keywords to explicitly list 'Object-Oriented Programming (Java, C++)', 'NoSQL (MongoDB)', 'Applied Machine Learning (YOLO)', and add 'Relevant Coursework: Data Structures & Algorithms'.",
+      "Step 2 (Quick Win): Configure a GitHub Actions CI pipeline in your Receipt Management repository and add automated testing details (Jest/Cypress) to your project bullet points.",
+      "Step 3 (Short Term): Integrate automated unit/integration tests with Jest and Playwright across your backend API and React capstone frontend.",
+      "Step 4 (Short Term & AI Trend): Complete the Hugging Face AI Agents course and add LLM-based explanation generation to your Deepfake Detection App.",
+      "Step 5 (Medium Term & High Market Demand): Study for and earn the AWS Certified Cloud Practitioner (CLF-C02) credential.",
+      "Step 6 (Medium Term): Deploy your full-stack Receipt Management application onto AWS infrastructure (S3, RDS, EC2/Lambda) to prove hands-on cloud deployment capability."
+    ]
+  },
+  "cost_usd": 0.068529
+}

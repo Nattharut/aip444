@@ -1,0 +1,167 @@
+{
+  "slug": "internship-software-engineering-veeda-ai",
+  "extracted_at": "2026-12-09T12:47:29.873385",
+  "today_used": "2026-12-09",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "posting": {
+    "title": "Internship - Software Engineering",
+    "company": "Veeda AI",
+    "location": "Toronto, ON",
+    "remote_status": "hybrid",
+    "employment_type": "part_time",
+    "term": null,
+    "posting_date_evidence": "1 month ago",
+    "posting_date_kind": "relative",
+    "posted_date": null,
+    "posting_age_days": 30,
+    "required_skills": [
+      "Object-oriented programming",
+      "Web application development"
+    ],
+    "preferred_skills": [
+      "AWS",
+      "Google Cloud",
+      "CI/CD"
+    ],
+    "soft_skills": [],
+    "seniority": "intern_coop",
+    "experience_years_min": null,
+    "experience_text": "A Bachelor's degree or equivalent hands-on experience in Computer Science, Engineering, or a related technical field, or you are currently working toward one.",
+    "education": "Bachelor's degree in Computer Science, Engineering, or a related technical field (or currently working toward one)",
+    "equivalent_experience_accepted": true,
+    "salary": null,
+    "responsibilities": [
+      "Develop data ETL, data lake and other data tooling that processes hundreds of TBs of data",
+      "Develop user-friendly frontend and backend systems for data visualization",
+      "Increase efficiency for the data team and AI researchers",
+      "Work in the same repositories, on the same clusters, and against the same data as the rest of the technical staff",
+      "Ship one artifact the team keeps using and write up findings and what to try next"
+    ],
+    "application_instructions": null,
+    "sensitive_info_requested": [],
+    "extraction_notes": "Posting date is relative (\"1 month ago\") as shown at capture. No salary information is given. Role is listed as Hybrid and Part-time in Toronto, ON. The page includes LinkedIn UI clutter (\"Use AI to assess how you fit\", \"Tailor my resume\") which is not part of the job description."
+  },
+  "age": {
+    "posting_age_days": 30,
+    "basis": "relative_to_capture",
+    "posted_date": "2026-11-09",
+    "llm_value": 30,
+    "note": "30 days before capture 2026-12-09 -> posted 2026-11-09; today 2026-12-09"
+  },
+  "source": {
+    "file_name": "veeda-ai-software-engineering-intern.pdf",
+    "sha256": "365506c29ddc2649016c9bd0a6cd95a0ce2a789a0eaab6739ec55283f9ec8ae6",
+    "pages": 2,
+    "char_count": 2446,
+    "truncated": false,
+    "capture_date": "2026-12-09",
+    "capture_date_source": "pdf_metadata",
+    "emails": [],
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4482800933/"
+    ]
+  },
+  "research": {
+    "status": "ok",
+    "error": null,
+    "researched_at": "2026-12-09T12:47:29.874352",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "queries": [
+      "\"Veeda AI\" Toronto company",
+      "\"Veeda AI\" funding OR layoffs OR hiring 2026",
+      "\"Veeda AI\" intern OR co-op reviews Glassdoor interview",
+      "\"Veeda AI\" engineering blog OR tech stack OR \"world models\" Sanja Fidler"
+    ],
+    "result": {
+      "company_summary": "Veeda AI (legal name Veeda Innovation Inc.) is a Toronto-headquartered AI research company founded in 2026 that builds multimodal foundation \"world models\" — generative simulations of physical reality that let robots and other embodied agents learn through interaction rather than real-world trial and error. It was launched by CEO Sanja Fidler, formerly VP of AI research at Nvidia, together with former Nvidia colleagues Zan Gojcic (CTO) and Huan Ling (chief scientist), and is positioned as infrastructure for \"Physical AI\" and robotics.",
+      "industry": "Artificial intelligence — world models / Physical AI and robotics infrastructure",
+      "size": "11-50 employees",
+      "headquarters": "Toronto, Canada (offices also in Zurich, Mountain View, and Singapore)",
+      "website": null,
+      "recent_news": [
+        {
+          "headline": "Veeda AI raises over $90M seed round led by Khosla Ventures and Radical Ventures",
+          "date": "2026-08-19",
+          "summary": "Toronto-based Veeda AI secured more than US$90 million in seed financing led by Khosla Ventures and Radical Ventures, described as among the largest seed raises in Canadian history. Khosla's Sven Strohband and Radical's Tomi Poutanen joined the board.",
+          "url": "https://app.fundz.net/fundings/veeda-ai-funding-round-seed-305550"
+        },
+        {
+          "headline": "Sanja Fidler launches Veeda AI to build world models for physical robotics",
+          "date": "2026-08-19",
+          "summary": "Former Nvidia Toronto AI lab leader Sanja Fidler publicly launched Veeda AI with former Nvidia colleagues Zan Gojcic and Huan Ling, focused on simulated physical environments for embodied AI.",
+          "url": "https://betakit.com/former-nvidia-lab-leader-sanja-fidler-launches-veeda-ai-to-tackle-world-models"
+        },
+        {
+          "headline": "Veeda AI recruiting scientists, ML engineers and data/cluster staff",
+          "date": "2026",
+          "summary": "Coverage reports the company is recruiting scientists, ML engineers, data-preparation staff and people to run the chip clusters that train its systems, with live postings including AI Scientist and Senior Machine Learning Engineer – Data Infrastructure on its Ashby board.",
+          "url": "https://www.theantijobboard.com/startups/companies/veeda-ai"
+        },
+        {
+          "headline": "Capital earmarked for research hires and dense GPU clusters",
+          "date": "2026-08-19",
+          "summary": "Simplify Jobs summarizes that the $90M round funds research hires and dense GPU clusters to accelerate model training, with hybrid work options listed as a benefit.",
+          "url": "https://simplify.jobs/c/Veeda-AI"
+        }
+      ],
+      "culture_signals": [
+        {
+          "signal": "The company describes itself as \"small, fast-moving\" in coverage of its hiring plans.",
+          "sentiment": "mixed",
+          "source_url": "https://www.theantijobboard.com/startups/companies/veeda-ai"
+        },
+        {
+          "signal": "A Glassdoor job-listing page shows a \"Veeda 5.0\" rating next to Member of Technical Staff roles in Zürich, but this is a job-board snippet rather than a review page and should not be treated as reliable employee feedback.",
+          "sentiment": "mixed",
+          "source_url": "https://www.glassdoor.ie/Job/z%C3%BCrich-member-of-technical-staff-jobs-SRCH_IL.0,6_IC3297851_KO7,32.htm"
+        },
+        {
+          "signal": "Benefits listing on Simplify Jobs mentions only \"Hybrid Work Options\" — no other perks or culture details are published.",
+          "sentiment": "mixed",
+          "source_url": "https://simplify.jobs/c/Veeda-AI"
+        },
+        {
+          "signal": "No engineering blog or technical writing from the company was found; its public voice is Fidler's LinkedIn launch post and press/investor coverage.",
+          "sentiment": "mixed",
+          "source_url": "https://betakit.com/former-nvidia-lab-leader-sanja-fidler-launches-veeda-ai-to-tackle-world-models"
+        }
+      ],
+      "applicant_insights": [
+        "This appears to be a direct employer posting: the role maps to Veeda's own Ashby job board (jobs.ashbyhq.com/veeda-labs), and an internship aggregator carries the same role with matching text — not a staffing agency.",
+        "An aggregator's copy of the role describes it as a paid, part-time position; the posting itself does not state hours or pay, so confirm both before applying.",
+        "Tech-stack hints from a related Zürich \"Member of Technical Staff – Data\" listing mention Spark, Python, hardware/sensors, and licensing/provenance constraints on training data — consistent with the ETL, data-lake and visualization work in this internship.",
+        "The posting's \"ship one artifact the team keeps using\" framing suggests interns are evaluated on a concrete shipped tool, and the role promises work in the same repositories and clusters as full technical staff.",
+        "No information was found on the intern interview process, return-offer rates, or intern compensation."
+      ],
+      "concerns": [
+        "The company was only founded in 2026 and publicly launched in August 2026, so there is no track record with interns or co-ops.",
+        "No credible employee reviews exist for Veeda AI; Glassdoor results for \"Veeda\" are dominated by Veeda Clinical Research and OpsVeda, which are different companies.",
+        "Coverage notes no named customers, so commercial traction is unproven.",
+        "The role's hours and pay are unclear from the posting itself, and one aggregator describes it as part-time.",
+        "With 11-50 employees and a very recent launch, priorities and team structure may shift quickly."
+      ],
+      "sources": [
+        "https://www.ai-market-watch.com/company/veeda-ai",
+        "https://www.osler.com/en/about-us/representative-work/veeda-innovation-inc",
+        "https://intelligence.cvca.ca/company/36370",
+        "https://aiwiki.ai/wiki/veeda_ai",
+        "https://tracxn.com/d/companies/veeda-ai/__oKH8f8STTx1_F7lbFSVSaJLY1UEgU5pjTfYr-vLmUjU",
+        "https://www.theantijobboard.com/startups/companies/veeda-ai",
+        "https://app.fundz.net/fundings/veeda-ai-funding-round-seed-305550",
+        "https://aifunding.me/companies/veeda-ai",
+        "https://simplify.jobs/c/Veeda-AI",
+        "https://venturecapitaltracker.com/startup/veeda",
+        "https://www.glassdoor.com/Interview/OpsVeda-Interview-Questions-E611859.htm",
+        "https://www.glassdoor.com/Overview/Working-at-Veeda-Clinical-Research-EI_IE335704.11,34.htm",
+        "https://www.glassdoor.ie/Job/z%C3%BCrich-member-of-technical-staff-jobs-SRCH_IL.0,6_IC3297851_KO7,32.htm",
+        "https://interninsider.me/internships/veeda-ai/internship-software-engineering-78dc78c4-5d24-4c20-9f4e-2d967db9241a",
+        "https://letsdatascience.com/news/sanja-fidler-launches-veeda-ai-for-world-models-19b8c0fe",
+        "https://borealsignal.ca/stories/sanja-fidler-launches-veeda-ai-to-build-world-models-for-physical-robotics",
+        "https://betakit.com/former-nvidia-lab-leader-sanja-fidler-launches-veeda-ai-to-tackle-world-models",
+        "https://www.narracomm.com/sanja-fidler-co-founds-veeda-ai-with-former-nvidia-collaborators-to-build-world-models-for-physical-ai",
+        "https://www.techdeckmag.com/post/beyond-the-chatbot-sandbox-sanja-fidler-s-veeda-ai-wants-to-build-a-training-ground-for-robots"
+      ],
+      "confidence": "medium"
+    }
+  }
+}
