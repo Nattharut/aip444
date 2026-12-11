@@ -50,7 +50,15 @@ On top of that, the classifier marked C# and ASP.NET Core "missing" once and "pa
 
 **What I would change.** Require gap framing to be either a fact from the resume or a plan worded as a plan ("I plan to..."). Add a check that flags present-tense claims ("I am studying", "I have built") whose key terms do not appear in `resume.json`.
 
-## 5. Smaller problems
+## 5. A hard eligibility requirement is treated like a wish
+
+**What happened.** The Stripe PhD machine learning internship requires being enrolled in a PhD and going back to it afterwards. The system scored it 13 (growth), which is right, but the advice said "Applying anyway costs little" and wrote a full cover letter that frames the missing PhD as something to talk around. For this posting, that wastes the applicant's time.
+
+**Why.** The prompts treat every requirement as soft, because the spec asks the system to counter people who talk themselves out of applying. Nothing separates "3+ years of React" (often flexible) from "currently enrolled in a PhD" (a gate). The same run showed a related extraction problem: three requirement paragraphs (the PhD, practical ML experience, and ML expertise) were merged into one experience requirement worth 2.0 points. It was scored missing as a whole, although the resume has some practical ML project work, and the PhD was counted a second time as the education requirement.
+
+**Fix.** Add an eligibility flag to extracted requirements for enrollment, degree level, work authorization and security clearance. When a gate is not met, the band message should say so first, and the advice should point to a nearby role at the same company (here, Stripe's regular software engineering internship) instead of writing a cover letter. Splitting requirement paragraphs into one item per sentence before scoring would fix the merged requirement.
+
+## 6. Smaller problems
 
 - **The fake posting scored 100% "strong".** Its only scorable requirement was "no experience needed". The red banner comes first and the advice opens with a do-not-send warning, so the user is protected. Still, a score built from one requirement means nothing. The report should say "too few requirements to score" when there are fewer than 3.
 - **The pay check compares against the market maximum.** The fake's $48 to $55 an hour came out only 1.13x the market maximum, because Amazon's $100,810 a year converts to $48.47 an hour at 2,080 hours. Against the median midpoint ($26.75) it is about 2x, which is the real warning sign. Tetra Tech's pay could not be compared at all, because its currency was extracted as null and the market data is CAD.
@@ -68,12 +76,13 @@ What works:
 - Anything code can decide, code decides: posting ages, salary maths, skill counts, the fit score from labels, and the verdict rules.
 - Every model call uses a strict schema, and both validation and length cut-offs retry once.
 - Failures degrade instead of crashing. Unreadable PDFs exit with a message, failed searches become "not completed", and the report is always written.
-- On the four Phase 3 runs, the agent used WHOIS and search every time. It caught every planted scam signal in the fake posting.
+- On all six Phase 3 runs, the agent used WHOIS and search every time. It caught every planted scam signal in the fake posting.
 - Cost was $0.077 for Phase 1 (8 postings, 40 searches), $0.035 for Phase 2, and $0.05 to $0.07 per Phase 3 run.
 
 Where it falls short:
 - It is weakest where the model has to interpret wording: either/or requirements, which LinkedIn label wins, and how generous "partial" is.
 - The score is stable at the band level, not at the point level.
 - The cover letter text needs a human read before it is sent, because it can claim things the resume does not support.
+- It cannot tell a hard eligibility requirement from a flexible one, so it can encourage an application that cannot succeed.
 
 My overall take: I would trust it to screen postings and to flag scams. The legitimacy check caught every planted sign in the fake posting, and once the rule was fixed it cleared a real employer. I would not send anything it writes without reading it first. The cover letter advice invented a study habit for me, and the resume edits deserve the same check. I read the fit score as a band, not a precise number.

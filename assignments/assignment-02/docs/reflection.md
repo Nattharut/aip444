@@ -72,7 +72,7 @@ Real costs from `data/run-log.jsonl`:
 | Phase 2 | $0.035, then $0.027 and $0.069 on two re-runs (the resume parse was reused; the last one paid twice for a cut-off Gemini call) |
 | Phase 3, per posting | $0.051 to $0.072 (10 to 12 requests, 5 to 9 searches, 1 WHOIS) |
 
-The whole assignment, including tests, cost about $0.58. Each phase also has a cost ceiling in code: $1.00 for Phase 1, $0.30 for Phases 2 and 3, adjustable with `--max-cost`.
+The whole assignment, including tests, cost about $0.64. Each phase also has a cost ceiling in code: $1.00 for Phase 1, $0.30 for Phases 2 and 3, adjustable with `--max-cost`.
 
 ## Coding agent process for Phase 3
 
@@ -96,12 +96,12 @@ The whole assignment, including tests, cost about $0.58. Each phase also has a c
    - extraction was cut off at 4,000 tokens even at low reasoning effort, so the limit went to 8,000
 5. **The four evaluation runs.** The Tetra Tech false red appeared, and the rule was changed to need a regex match. A search failed because the model sent the string "null" as a site filter, so `web_search.py` now handles that.
 6. **Re-runs.** Tetra Tech came back green, and the Phase 2 re-run picked up a skill alias ("REST/JSON") that had made REST APIs look missing.
-7. **Checking against the spec.** The gap triage had only 5 gaps, all quick wins or short-term, while the match table showed C#, Azure, Go, Spark and others as missing with no advice at all. The prompt now requires every absent skill in at least 25% of postings to be covered (related ones can share a gap) and asks for the honest level rather than the most encouraging one. The re-run produced 9 gaps: 4 quick wins, 2 short-term and 3 medium-term.
+7. **Checking against the spec.** The gap triage had only 5 gaps, all quick wins or short-term, while the match table showed C#, Azure, Go, Spark and others as missing with no advice at all. The prompt now requires every absent skill in at least 25% of postings to be covered (related ones can share a gap) and asks for the honest level rather than the most encouraging one. The re-run produced 9 gaps: 4 quick wins, 2 short-term and 3 medium-term. I also added a third scoring run on a Stripe PhD machine learning internship so the bottom band is covered. It scored 13 (growth) and exposed a new weakness: the advice treats a hard eligibility requirement like a PhD the same as a flexible one.
 
 **What I had to fix by hand or redirect.** I did not edit the code by hand. My corrections were about direction and review, and they mattered more than any single line of code:
 - **Inputs.** The agent's first shortlist came from a LinkedIn search and included Summer 2027 and 16-month roles. I am only available January to April 2027, so I pointed it to my own application history. It re-checked the list and replaced four postings. Without that, the market analysis would have described a market I cannot apply to, which defeats the point of the tool.
 - **Real data.** I pointed it to my actual master resume instead of a test file, so the gap analysis and fit scores ran on true information.
-- **Cost gates.** I set a $3 budget and approved each paid phase run separately, so the agent had to state the expected cost before every real run. The total came to about $0.58.
+- **Cost gates.** I set a $3 budget and approved each paid phase run separately, so the agent had to state the expected cost before every real run. The total came to about $0.64.
 - **Ownership of judgment.** I had it leave every opinion in the evaluation files to me and ask for them directly, so the evals record my assessment, not the model's view of its own work.
 - **Privacy.** I decided the scrubbed resume data could be committed and the raw PDFs could not.
 

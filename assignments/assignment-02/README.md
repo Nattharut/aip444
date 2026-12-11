@@ -150,7 +150,7 @@ The four files are in `eval/`, and each says how it was produced.
 | File | What it covers |
 |---|---|
 | `eval/extraction-spot-check.md` | Expected values were drafted from the PDF text before extraction ran and checked by hand against the PDFs, then compared with `data/jobs/<slug>.json` |
-| `eval/scoring-check.md` | A good-fit posting (Tetra Tech, 60) and a weaker one (Cisco, 44) through Phase 3, plus the same posting run twice to check that the score and advice stay consistent |
+| `eval/scoring-check.md` | Three fit levels through Phase 3: Tetra Tech (60, good), Cisco (44, stretch) and a Stripe PhD role (13, growth), plus the same posting run twice to check that the score and advice stay consistent |
 | `eval/legitimacy-check.md` | A real posting and `eval/fixtures/fake-posting.html` (printed to PDF), a deliberately fraudulent posting |
 | `eval/failure-analysis.md` | Cases where the system was wrong or surprising, and why |
 

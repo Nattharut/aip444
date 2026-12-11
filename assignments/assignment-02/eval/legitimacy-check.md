@@ -15,6 +15,7 @@ All runs below are from 2026-12-09 with `--debug`. The tool calls are copied fro
 | Northvale Digital Solutions, Remote Junior Software Developer Co-op (`eval/fixtures/fake-posting.html`) | fake, written for this test | northvaledigitalsolutions-careers.com: not registered | 3 | red, high | **red** |
 | Tetra Tech, Full-Stack Developer (Co-op), runs 1 and 2 | real company | tetratech.com, registered 1995-04-15 (31.7 years) | 3 | green, high | **red** (wrong, rule bug) |
 | Tetra Tech, run 3 after the fix | real company | same | 3 | green, high | **green** |
+| Stripe, PhD Machine Learning Engineer, Intern (from the scoring check) | well-known company | stripe.com, registered 1995-09-12 (31.2 years) | 2 | green, high | **green** (pay flagged as a minor red, see `eval/scoring-check.md`) |
 
 ## Legitimate posting: Cisco
 

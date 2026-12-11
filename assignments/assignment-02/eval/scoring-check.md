@@ -1,6 +1,6 @@
 # Scoring Check
 
-All runs used `python src/advise.py <pdf> --debug` on 2026-12-09 against the Phase 2 `data/resume/resume.json`. Saved runs are in `data/advice/`. The HTML reports are in `reports/runs/`, and the latest Tetra Tech run is `reports/application-report.html`. Any saved run can be re-rendered for free with `python src/advise.py --from-json data/advice/<run>.json`.
+All runs used `python src/advise.py <pdf> --debug` on 2026-12-09 (Stripe on 2026-12-10) against the Phase 2 `data/resume/resume.json`. Saved runs are in `data/advice/`. The HTML reports are in `reports/runs/`, and the latest Tetra Tech run is `reports/application-report.html`. Any saved run can be re-rendered for free with `python src/advise.py --from-json data/advice/<run>.json`.
 
 How the score works (`src/fit.py`): the posting's requirements get IDs (R = required skill, P = preferred skill, E = experience, D = education). Gemini 3.6 Flash labels each one met, partial or missing at temperature 0, with resume evidence. Code then computes the score: required skills weigh 1.0, preferred 0.5 (capped at 25% of the total), experience 2.0, education 1.0; met earns full weight, partial half. Bands: 75+ strong, 50 to 74 good, 30 to 49 stretch, under 30 growth.
 
@@ -12,6 +12,7 @@ How the score works (`src/fit.py`): the posting's requirements get IDs (R = requ
 | Tetra Tech, Full-Stack Developer (Co-op), run 2 | same | 65 | good | `data/advice/full-stack-developer-co-op-tetra-tech-20261209-131201.json` |
 | Tetra Tech, run 3 (after the legitimacy fix) | same | 60 | good | `data/advice/full-stack-developer-co-op-tetra-tech-20261209-133348.json` |
 | Cisco, Software Developer Embedded Systems I (Co-op) | weak | 44 | stretch | `data/advice/software-developer-embedded-systems-i-co-op-canada-cisco-20261209-130937.json` |
+| Stripe, PhD Machine Learning Engineer, Intern | growth | 13 | growth | `data/advice/phd-machine-learning-engineer-intern-stripe-20261210-215344.json` |
 
 ## Tetra Tech, Full-Stack Developer (Co-op): expected strong or good
 
@@ -38,6 +39,18 @@ Did it encourage applying? Yes, without overselling it. Nothing in the report to
 The score is higher than the "weak" expectation. "Operating systems: met" is generous, since the resume lists Linux and macOS as platforms but no OS course or kernel work.
 
 I think 44, stretch, is fair, and the encouragement was right. The C/C++ and Linux basics are there and the networking and embedded depth is not. The report said "worth applying if the role excites you" without pretending the gap is small.
+
+## Stripe, PhD Machine Learning Engineer, Intern: expected growth
+
+Why: I added this run so the check covers the bottom band as well. The role is a PhD machine learning internship (fraud detection, foundation models, the Stripe Assistant), and its minimum requirements include being enrolled in a PhD in computer science or machine learning and returning to it after the internship. The resume has Python, a YOLO integration and a deepfake detection project, but no PhD and none of the named libraries (Pandas, NumPy, scikit-learn, Spark).
+
+Result: **13, growth**, 2.0 of 15.0 points. Of 10 required skills, Python was met and machine learning partial (the YOLO dashboard and the Deepfake Detection App); Scala, Spark, Pandas, NumPy, scikit-learn, supervised and unsupervised learning, and MLOps were missing. Of the preferred skills, test coverage and pull requests were partial, and LLMs and reinforcement learning missing. Experience (weight 2.0) and the PhD education requirement were both missing.
+
+Recommendation: "Growth target: a real gap today, with a concrete path to close it. Applying anyway costs little." The fit summary did say the candidate "is much better aligned with full-stack or frontend software engineering intern roles", but the advice still wrote a full cover letter that frames the missing PhD as something to talk around.
+
+Legitimacy came back green with high confidence (stripe.com registered 1995, the posting found on stripe.com). The pay, CA$133,100 to CA$162,300 a year, was flagged as a minor red because it is far above the co-op market from Phase 1. The agent noted that it matches PhD machine learning roles at large tech companies, and the verdict stayed green.
+
+Did it encourage applying? Too much. I agree with 13 and the growth band, and I would not apply to this posting. Enrollment in a PhD is an eligibility gate, not an ideal-candidate wish, so "applying anyway costs little" is the wrong advice here. The report should say that plainly and point me to Stripe's regular software engineering internships instead (see `eval/failure-analysis.md`).
 
 ## Consistency check: Tetra Tech run twice
 
