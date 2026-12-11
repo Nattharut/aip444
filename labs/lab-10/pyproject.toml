@@ -1,0 +1,11 @@
+[project]
+name = "media-data-uri"
+version = "0.1.0"
+description = "Encode and decode media files as Base64 Data URIs"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2"]
+
+[tool.pytest.ini_options]
+# Puts lab-10/ on sys.path so tests can `import src` without installing it.
+pythonpath = ["."]
+testpaths = ["tests"]
